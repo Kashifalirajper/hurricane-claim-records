@@ -1,0 +1,5763 @@
+[
+  {
+    "claim_id": "LM-GC-0001",
+    "policy_number": "[masked]",
+    "date_filed": "2026-10-28",
+    "inspection_date": "2026-11-03",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Lake Charles",
+    "county": "Calcasieu Parish",
+    "state": "LA",
+    "form": {
+      "damage_type": "Roof Damage",
+      "occupancy_status": "Relocated - with family",
+      "description": "Big section of the roof tore off over the back bedroom during the storm and rain got in. We are staying with my sister in Sulphur until it is covered.",
+      "estimated_loss": 58400
+    },
+    "photo": {
+      "reference": "FPN-0137",
+      "notes": "Photos show roughly a third of the roof decking missing over the rear bedroom, rafters exposed and wet insulation on the floor. Remaining rooms dry, walls standing."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0006",
+          "LM-GC-0132"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Major Structural"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0002",
+    "policy_number": "[masked]",
+    "date_filed": "2026-10-28",
+    "inspection_date": "2026-10-31",
+    "property_type": "Mobile Home",
+    "street_address": "[masked]",
+    "city": "Houma",
+    "county": "Terrebonne Parish",
+    "state": "LA",
+    "form": {
+      "damage_type": "Wind Damage",
+      "occupancy_status": "Staying in home",
+      "description": "The wind pulled some of the siding loose on the side of the trailer. We are still living here and everything inside is fine, just want it looked at.",
+      "estimated_loss": 3900
+    },
+    "photo": {
+      "reference": "FPN-0064",
+      "notes": "Photos show skirting panels torn away along the east side and one section of gutter hanging. Roof, walls and tie-downs intact; no interior damage seen."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0025"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Minor Cosmetic"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0003",
+    "policy_number": "[masked]",
+    "date_filed": "2026-10-28",
+    "inspection_date": "2026-11-02",
+    "property_type": "Condo Unit",
+    "street_address": "[masked]",
+    "city": "Metairie",
+    "county": "Jefferson Parish",
+    "state": "LA",
+    "form": {
+      "damage_type": "Flood / Water Intrusion",
+      "occupancy_status": "Relocated - hotel",
+      "description": "Water came up into the first floor unit and sat there for two days before it went down. Floors are ruined and it smells bad, we moved to a hotel.",
+      "estimated_loss": 118600
+    },
+    "photo": {
+      "reference": "FPN-0191",
+      "notes": "Photos show waterline about 30 inches up the walls, saturated drywall and warped subfloor through the whole unit. Mold starting, power off to the floor. Not habitable."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0051",
+          "LM-GC-0087"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Urgent Unlivable"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0004",
+    "policy_number": "[masked]",
+    "date_filed": "2026-10-29",
+    "inspection_date": "2026-11-07",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Biloxi",
+    "county": "Harrison County",
+    "state": "MS",
+    "form": {
+      "damage_type": "Minor Damage",
+      "occupancy_status": "Staying in home",
+      "description": "Minor damage. Lost some shingles and a few things got wet but we are okay and staying in the house. Just need someone to come out.",
+      "estimated_loss": 96200
+    },
+    "photo": {
+      "reference": "FPN-0008",
+      "notes": "Photos show roof decking gone over the kitchen and two bedrooms, sky visible from inside, ceilings collapsed and standing water on the floors. Not safe to occupy."
+    },
+    "flags": [],
+    "reference_only": {
+      "handler_queue": "Urgent Unlivable"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0005",
+    "policy_number": "[masked]",
+    "date_filed": "2026-10-29",
+    "inspection_date": "2026-11-01",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Mobile",
+    "county": "Mobile County",
+    "state": "AL",
+    "form": {
+      "damage_type": "Roof Damage",
+      "occupancy_status": "Staying in home",
+      "description": "A few shingles blew off near the chimney and we have a small leak stain in the living room ceiling. Put a tarp up ourselves and we are still at home.",
+      "estimated_loss": 14700
+    },
+    "photo": {
+      "reference": "FPN-0046",
+      "notes": "Photos show tarp secured over a small area of missing shingles by the chimney and a dry water stain on the living room ceiling. Interior otherwise dry, power on."
+    },
+    "flags": [],
+    "reference_only": {
+      "handler_queue": "Routine Repair"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0006",
+    "policy_number": "[masked]",
+    "date_filed": "2026-10-28",
+    "inspection_date": "2026-11-03",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Lake Charles",
+    "county": "Calcasieu Parish",
+    "state": "LA",
+    "form": {
+      "damage_type": "Roof Damage",
+      "occupancy_status": "Staying in home",
+      "description": "Shingles came off the back slope during the storm and I can see daylight in the upstairs bedroom ceiling. We are still sleeping in the house but it is leaking.",
+      "estimated_loss": 58400
+    },
+    "photo": {
+      "reference": "FPN-0137",
+      "notes": "Photos show roof decking exposed over two bedrooms at the rear of the house with shingles stripped from the back slope. Tarp in place and interior staining visible."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0001",
+          "LM-GC-0132"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Major Structural"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0007",
+    "policy_number": "[masked]",
+    "date_filed": "2026-10-28",
+    "inspection_date": "2026-11-01",
+    "property_type": "Mobile Home",
+    "street_address": "[masked]",
+    "city": "Houma",
+    "county": "Terrebonne Parish",
+    "state": "LA",
+    "form": {
+      "damage_type": "Flood / Water Intrusion",
+      "occupancy_status": "Relocated - with family",
+      "description": "Water came up to the floor in the living area and has not drained after two days. The trailer is sitting lower on one side and we cannot stay in it.",
+      "estimated_loss": 112000
+    },
+    "photo": {
+      "reference": "FPN-0058",
+      "notes": "Photos show standing water inside the home and a collapsed section of floor near the back door. Structure is unsafe to enter and the unit has shifted off its blocks."
+    },
+    "flags": [],
+    "reference_only": {
+      "handler_queue": "Urgent Unlivable"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0008",
+    "policy_number": "[masked]",
+    "date_filed": "2026-10-29",
+    "inspection_date": "2026-11-05",
+    "property_type": "Condo Unit",
+    "street_address": "[masked]",
+    "city": "Gulf Shores",
+    "county": "Baldwin County",
+    "state": "AL",
+    "form": {
+      "damage_type": "Interior Water Damage",
+      "occupancy_status": "Staying in home",
+      "description": "Small brown stain on the hallway ceiling of the condo from the rain last week. Otherwise it looks fine and we are staying put.",
+      "estimated_loss": 7300
+    },
+    "photo": {
+      "reference": "FPN-0112",
+      "notes": "Photos show one damp patch on the hallway ceiling about the size of a dinner plate. No structural damage seen and the roof membrane appears intact."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0031",
+          "LM-GC-0119",
+          "LM-GC-0157"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Routine Repair"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0009",
+    "policy_number": "[masked]",
+    "date_filed": "2026-10-29",
+    "inspection_date": "2026-11-02",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Biloxi",
+    "county": "Harrison County",
+    "state": "MS",
+    "form": {
+      "damage_type": "Wind Damage",
+      "occupancy_status": "Relocated - hotel",
+      "description": "The sheeting on the north wall of the house peeled away in the wind and water got in through the gap. We have been staying with my sister since.",
+      "estimated_loss": 71500
+    },
+    "photo": {
+      "reference": "FPN-0023",
+      "notes": "Photos show exposed wall framing on the north side where sheathing was torn off. Tarp is secured over the opening and the interior wall is wet at the base."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0035",
+          "LM-GC-0133"
+        ]
+      },
+      {
+        "type": "occupancy_does_not_match_description"
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Major Structural"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0010",
+    "policy_number": "[masked]",
+    "date_filed": "2026-10-30",
+    "inspection_date": "2026-11-07",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Pensacola",
+    "county": "Escambia County",
+    "state": "FL",
+    "form": {
+      "damage_type": "Tree Impact",
+      "occupancy_status": "Staying in home",
+      "description": "A big oak limb came down onto the garage roof during the storm. Looks like there is a hole and the gutter is pulled off. We are still living at the house.",
+      "estimated_loss": 9600
+    },
+    "photo": {
+      "reference": "FPN-0189",
+      "notes": "Photos show a small hole in the garage roof where the limb struck and a crushed section of gutter along the east edge. Main house roof appears intact."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0178"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Routine Repair"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0011",
+    "policy_number": "[masked]",
+    "date_filed": "2026-10-30",
+    "inspection_date": "2026-11-06",
+    "property_type": "Duplex",
+    "street_address": "[masked]",
+    "city": "Thibodaux",
+    "county": "Lafourche Parish",
+    "state": "LA",
+    "form": {
+      "damage_type": "Structural Damage",
+      "occupancy_status": "Unknown",
+      "description": "The one side of the duplex has shifted and there are big cracks in the foundation. Floors slope toward the kitchen. Not sure who to call first.",
+      "estimated_loss": 128000
+    },
+    "photo": {
+      "reference": "FPN-0074",
+      "notes": "Photos show a cracked foundation along the north wall and a sagging floor in the front unit. Unit appears to have shifted on the piers and is not safe to occupy."
+    },
+    "flags": [
+      {
+        "type": "occupancy_unknown"
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Major Structural"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0012",
+    "policy_number": "[masked]",
+    "date_filed": "2026-10-31",
+    "inspection_date": "2026-11-08",
+    "property_type": "Mobile Home",
+    "street_address": "[masked]",
+    "city": "Port Arthur",
+    "county": "Jefferson County",
+    "state": "TX",
+    "form": {
+      "damage_type": "Wind Damage",
+      "occupancy_status": "Relocated - shelter",
+      "description": "Roof panels blew off the mobile home and rain is coming in over the living room. We are at the shelter until someone can come out.",
+      "estimated_loss": 46800
+    },
+    "photo": {
+      "reference": "FPN-0161",
+      "notes": "Photos show no roof over the living room with panels missing and sky visible through the ceiling. Interior is soaked and the unit cannot be occupied in its current state."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0034",
+          "LM-GC-0083"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Urgent Unlivable"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0013",
+    "policy_number": "[masked]",
+    "date_filed": "2026-10-31",
+    "inspection_date": "2026-11-04",
+    "property_type": "Condo Unit",
+    "street_address": "[masked]",
+    "city": "Galveston",
+    "county": "Galveston County",
+    "state": "TX",
+    "form": {
+      "damage_type": "Minor Damage",
+      "occupancy_status": "Staying in home",
+      "description": "A few shingles are missing from the roof and there is a bit of water on the balcony. Nothing major and we are staying in the unit for now.",
+      "estimated_loss": 4800
+    },
+    "photo": {
+      "reference": "FPN-0144",
+      "notes": "Photos show roof decking gone over the top floor unit with sky visible from inside the ceiling. Water staining on the walls and the unit is not safe to stay in."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0054",
+          "LM-GC-0085",
+          "LM-GC-0110",
+          "LM-GC-0114",
+          "LM-GC-0173"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Urgent Unlivable"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0014",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-01",
+    "inspection_date": "2026-11-09",
+    "property_type": "Townhouse",
+    "street_address": "[masked]",
+    "city": "Lake Charles",
+    "county": "Calcasieu Parish",
+    "state": "LA",
+    "form": {
+      "damage_type": "Interior Water Damage",
+      "occupancy_status": "Staying in home",
+      "description": "Water came in through a bedroom window during the storm and soaked the carpet. Carpet is still wet and smells musty, but the roof looks fine from the ground.",
+      "estimated_loss": 8900
+    },
+    "photo": {
+      "reference": "FPN-0009",
+      "notes": "Photos show wet carpet across one bedroom floor with water staining on the window sill. Roof intact with no visible openings; power on and house livable."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0149"
+        ]
+      },
+      {
+        "type": "city_spelling_changed"
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Routine Repair"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0015",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-01",
+    "inspection_date": "2026-11-05",
+    "property_type": "Townhouse",
+    "street_address": "[masked]",
+    "city": "Biloxi",
+    "county": "Harrison County",
+    "state": "MS",
+    "form": {
+      "damage_type": "Fence / Siding Damage",
+      "occupancy_status": "Relocated - with family",
+      "description": "House is destroyed and cannot be lived in. Fence came down on the side and gutter is hanging, so please send someone quickly.",
+      "estimated_loss": 3800
+    },
+    "photo": {
+      "reference": "FPN-0166",
+      "notes": "Photos show privacy fence down along the south side for about 20 ft and gutter hanging loose on the back eave. House structure intact, no roof or wall loss."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0089",
+          "LM-GC-0153"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Minor Cosmetic"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0016",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-02",
+    "inspection_date": "2026-11-10",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Mobile",
+    "county": "Mobile County",
+    "state": "AL",
+    "form": {
+      "damage_type": "Flood / Water Intrusion",
+      "occupancy_status": "Staying in home",
+      "description": "Water came up over the kitchen floor during the storm and has since gone back down. Floor is damp and the cabinets look swollen at the bottom.",
+      "estimated_loss": 19700
+    },
+    "photo": {
+      "reference": "FPN-0092",
+      "notes": "Photos show wet subfloor in the kitchen with lifted vinyl at the seams and staining on lower cabinet bases. Roof intact, house occupied and livable."
+    },
+    "flags": [],
+    "reference_only": {
+      "handler_queue": "Routine Repair"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0017",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-02",
+    "inspection_date": "2026-11-07",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Bay St. Louis",
+    "county": "Hancock County",
+    "state": "MS",
+    "form": {
+      "damage_type": "Roof Damage",
+      "occupancy_status": "Relocated - with family",
+      "description": "Part of the roof lifted up near the front of the house during the wind. You can see daylight through the attic when the wind blows hard.",
+      "estimated_loss": 88200
+    },
+    "photo": {
+      "reference": "FPN-0181",
+      "notes": "Photos show partial roof loss over the front bedrooms with decking exposed and attic open to weather. Interior ceiling collapse in one room; not safe to occupy."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0172"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Major Structural"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0018",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-03",
+    "inspection_date": "2026-11-11",
+    "property_type": "Townhouse",
+    "street_address": "[masked]",
+    "city": "Kenner",
+    "county": "Jefferson Parish",
+    "state": "LA",
+    "form": {
+      "damage_type": "Interior Water Damage",
+      "occupancy_status": "Staying in home",
+      "description": "The downstairs flooded during the storm and the water stood for a couple of days. Walls are dry now but the floor feels soft in places.",
+      "estimated_loss": 11600
+    },
+    "photo": {
+      "reference": "FPN-0031",
+      "notes": "Photos show ceiling staining in the downstairs hallway and warped flooring in one room. Walls dry to touch; power on and house livable with repairs."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0045"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Routine Repair"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0019",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-03",
+    "inspection_date": "2026-11-09",
+    "property_type": "Mobile Home",
+    "street_address": "[masked]",
+    "city": "Panama City",
+    "county": "Bay County",
+    "state": "FL",
+    "form": {
+      "damage_type": "Wind Damage",
+      "occupancy_status": "Relocated - hotel",
+      "description": "Skirting came off the bottom of the trailer and part of the roof edge tore away in the wind. Water is getting in along one side now.",
+      "estimated_loss": 47200
+    },
+    "photo": {
+      "reference": "FPN-0120",
+      "notes": "Photos show lifted roof panels along the east side and a visible gap where the wall meets the roof line. Interior wet near the gap; unit not safe to stay in."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0049",
+          "LM-GC-0154"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Major Structural"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0020",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-04",
+    "inspection_date": "2026-11-10",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Orange Beach",
+    "county": "Baldwin County",
+    "state": "AL",
+    "form": {
+      "damage_type": "Tree Impact",
+      "occupancy_status": "Staying in home",
+      "description": "A big pine came down across the fence line in the back yard. The roof and house look fine to me, it's just the fence that needs fixing.",
+      "estimated_loss": 3900
+    },
+    "photo": {
+      "reference": "FPN-0158",
+      "notes": "Photos show fence panels down along the back line for roughly 40 ft and a leaning post. No roof damage visible, and house exterior intact."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0078",
+          "LM-GC-0101",
+          "LM-GC-0148",
+          "LM-GC-0166"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Minor Cosmetic"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0021",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-04",
+    "inspection_date": "2026-11-12",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "New Orleans",
+    "county": "Orleans Parish",
+    "state": "LA",
+    "form": {
+      "damage_type": "Flood / Water Intrusion",
+      "occupancy_status": "Relocated - shelter",
+      "description": "Water got up to the ceiling on the ground floor and has not drained at all. The house smells terrible and we cannot stay in it.",
+      "estimated_loss": 214000
+    },
+    "photo": {
+      "reference": "FPN-0047",
+      "notes": "Photos show full flooding through the ground floor, water staining above the ceiling line and partial interior collapse in two rooms. Structure unsafe to enter."
+    },
+    "flags": [],
+    "reference_only": {
+      "handler_queue": "Urgent Unlivable"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0022",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-05",
+    "inspection_date": "2026-11-08",
+    "property_type": "Duplex",
+    "street_address": "[masked]",
+    "city": "Waveland",
+    "county": "Hancock County",
+    "state": "MS",
+    "form": {
+      "damage_type": "Roof Damage",
+      "occupancy_status": "Unknown",
+      "description": "A few ridge shingles blew off in the storm and I can see daylight through one spot in the attic. Inside looks dry so far and it is probably nothing major.",
+      "estimated_loss": 9800
+    },
+    "photo": {
+      "reference": "FPN-0029",
+      "notes": "Photos show a small patch of ridge shingles missing over the north slope with a tarp already in place. Interior ceilings are dry with no staining in the upstairs rooms."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0071",
+          "LM-GC-0128"
+        ]
+      },
+      {
+        "type": "occupancy_unknown"
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Routine Repair"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0023",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-05",
+    "inspection_date": "2026-11-13",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "League City",
+    "county": "Galveston County",
+    "state": "TX",
+    "form": {
+      "damage_type": "Structural Damage",
+      "occupancy_status": "Staying in home",
+      "description": "A crack runs up the back wall from the window and the house feels a little off level when I walk across the floor. Still staying here for now since the rest seems fine.",
+      "estimated_loss": 81500
+    },
+    "photo": {
+      "reference": "FPN-0105",
+      "notes": "Photos show diagonal cracking along the rear exterior wall at the window head and the floor sloping toward the hall. Possible foundation movement; flagged for structural review."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0131"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Major Structural"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0024",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-06",
+    "inspection_date": "2026-11-14",
+    "property_type": "Mobile Home",
+    "street_address": "[masked]",
+    "city": "Cameron",
+    "county": "Cameron Parish",
+    "state": "LA",
+    "form": {
+      "damage_type": "Wind Damage",
+      "occupancy_status": "Relocated - with family",
+      "description": "The trailer roof got torn up and rain came in over the bed and the kitchen. The back wall looks like it is pushing in. We are staying with my sister for now.",
+      "estimated_loss": 102000
+    },
+    "photo": {
+      "reference": "FPN-0140",
+      "notes": "Photos show roof panels torn away with open sky visible from inside and the rear wall collapsed at the bottom plate. Unit not habitable and no shelter is currently in place."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0036"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Urgent Unlivable"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0025",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-06",
+    "inspection_date": "2026-11-10",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Ocean Springs",
+    "county": "Jackson County",
+    "state": "MS",
+    "form": {
+      "damage_type": "Fence / Siding Damage",
+      "occupancy_status": "Staying in home",
+      "description": "The siding came ripped off the whole side of the house and I can see the sheathing underneath. It looks really bad from the yard. We are still living here.",
+      "estimated_loss": 2950
+    },
+    "photo": {
+      "reference": "FPN-0064",
+      "notes": "Photos show loose vinyl siding on one wall only with a single section hanging at the corner. Rest of the exterior is intact and the house is secure."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0002"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Minor Cosmetic"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0026",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-07",
+    "inspection_date": "2026-11-12",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Pascagoula",
+    "county": "Jackson County",
+    "state": "MS",
+    "form": {
+      "damage_type": "Minor Damage",
+      "occupancy_status": "Staying in home",
+      "description": "Minor damage from the storm; mostly a few things knocked over in the yard. We are staying put and it is livable as far as we can tell.",
+      "estimated_loss": 4200
+    },
+    "photo": {
+      "reference": "FPN-0177",
+      "notes": "Photos show roof decking exposed over most of the rear half with sections gone entirely. Interior ceilings have collapsed in two rooms and the structure is unsafe to enter."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0047",
+          "LM-GC-0150",
+          "LM-GC-0170"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Urgent Unlivable"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0027",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-07",
+    "inspection_date": "2026-11-11",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Lake Charles",
+    "county": "Calcasieu Parish",
+    "state": "LA",
+    "form": {
+      "damage_type": "Roof Damage",
+      "occupancy_status": "Unoccupied",
+      "description": "About half the roof is gone over the back bedrooms. The house is empty right now since we moved out after the storm.",
+      "estimated_loss": 54300
+    },
+    "photo": {
+      "reference": "FPN-0102",
+      "notes": "Photos show exposed decking and wet insulation over the rear bedrooms where shingles are missing. Front rooms are dry and no collapse was observed."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0040",
+          "LM-GC-0181"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Major Structural"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0028",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-08",
+    "inspection_date": "2026-11-14",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Port Neches",
+    "county": "Jefferson County",
+    "state": "TX",
+    "form": {
+      "damage_type": "Flood / Water Intrusion",
+      "occupancy_status": "Relocated - with family",
+      "description": "The garage flooded up to my knees and the water has not fully drained. We are living with family in town until it dries out.",
+      "estimated_loss": 27900
+    },
+    "photo": {
+      "reference": "FPN-0039",
+      "notes": "Photos show wet drywall in the garage to about four feet with staining at the baseboard. Main living area is dry with no water in the kitchen or bedrooms."
+    },
+    "flags": [],
+    "reference_only": {
+      "handler_queue": "Routine Repair"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0029",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-09",
+    "inspection_date": "2026-11-15",
+    "property_type": "Townhouse",
+    "street_address": "[masked]",
+    "city": "Mobile",
+    "county": "Mobile County",
+    "state": "AL",
+    "form": {
+      "damage_type": "Tree Impact",
+      "occupancy_status": "Staying in home",
+      "description": "A tree came down on the back deck and crushed the railing. Only small damage to the roof and we are still staying at the house.",
+      "estimated_loss": 7700
+    },
+    "photo": {
+      "reference": "FPN-0171",
+      "notes": "Photos show railing sections crushed flat and a deck board split under the fallen limb. Small dent at the roof edge and the rest of the roof is intact."
+    },
+    "flags": [],
+    "reference_only": {
+      "handler_queue": "Routine Repair"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0030",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-10",
+    "inspection_date": "2026-11-16",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Houma",
+    "county": "Terrebonne Parish",
+    "state": "LA",
+    "form": {
+      "damage_type": "Other",
+      "occupancy_status": "Unknown",
+      "description": "Carport roof is torn up and one of the support poles is bent over. Not sure what else got hit back there yet so still looking at it.",
+      "estimated_loss": 33700
+    },
+    "photo": {
+      "reference": "FPN-0088",
+      "notes": "Photos show carport roof panels down on the ground with a vehicle underneath the collapsed section. Support pole bent at the base. Main house roof appears intact."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0048"
+        ]
+      },
+      {
+        "type": "occupancy_unknown"
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Routine Repair"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0031",
+    "policy_number": "[masked]",
+    "date_filed": "2026-10-28",
+    "inspection_date": "2026-10-31",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Lake Charles",
+    "county": "Calcasieu Parish",
+    "state": "LA",
+    "form": {
+      "damage_type": "Roof Damage",
+      "occupancy_status": "Relocated - hotel",
+      "description": "Wind pulled most of the roof off during the storm and rain has been pouring into the upstairs bedrooms. We are staying at a hotel for now.",
+      "estimated_loss": 118500
+    },
+    "photo": {
+      "reference": "FPN-0112",
+      "notes": "Photos show open roof decking over the upstairs bedrooms, sky visible from inside, and standing water on the floors below. Not safe to occupy."
+    },
+    "flags": [
+      {
+        "type": "repeated_address",
+        "other_claims": [
+          "LM-GC-0056"
+        ]
+      },
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0008",
+          "LM-GC-0119",
+          "LM-GC-0157"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Urgent Unlivable"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0032",
+    "policy_number": "[masked]",
+    "date_filed": "2026-10-29",
+    "inspection_date": "2026-11-02",
+    "property_type": "Mobile Home",
+    "street_address": "[masked]",
+    "city": "Houma",
+    "county": "Terrebonne Parish",
+    "state": "LA",
+    "form": {
+      "damage_type": "Minor Damage",
+      "occupancy_status": "Staying in home",
+      "description": "Just a little water under the back door and some wet carpet. We're still sleeping at the house, nothing serious I think.",
+      "estimated_loss": 61500
+    },
+    "photo": {
+      "reference": "FPN-0187",
+      "notes": "Photos show mobile home flooded to about 30 inches on interior walls, subfloor soft and sagging, electrical panel submerged. Structure not safe to enter or occupy."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0058",
+          "LM-GC-0146"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Urgent Unlivable"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0033",
+    "policy_number": "[masked]",
+    "date_filed": "2026-10-29",
+    "inspection_date": "2026-11-03",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Metairie",
+    "county": "Jefferson Parish",
+    "state": "LA",
+    "form": {
+      "damage_type": "Wind Damage",
+      "occupancy_status": "Relocated - with family",
+      "description": "Wind tore off some siding on the east side and rain got in. We have moved in with my sister until it's dry.",
+      "estimated_loss": 7200
+    },
+    "photo": {
+      "reference": "FPN-0034",
+      "notes": "Photos show siding panels loose on east wall and a brown ceiling stain with small active leak in hall bath. Home livable, power on."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0151"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Routine Repair"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0034",
+    "policy_number": "[masked]",
+    "date_filed": "2026-10-30",
+    "inspection_date": "2026-11-05",
+    "property_type": "Townhouse",
+    "street_address": "[masked]",
+    "city": "Biloxi",
+    "county": "Harrison County",
+    "state": "MS",
+    "form": {
+      "damage_type": "Flood / Water Intrusion",
+      "occupancy_status": "Relocated - shelter",
+      "description": "Water came in through the ground floor and the roof has a hole over the back section. We are at the shelter with the kids.",
+      "estimated_loss": 52000
+    },
+    "photo": {
+      "reference": "FPN-0161",
+      "notes": "Photos show partial roof loss over rear unit, exposed wall framing on two ground-floor walls, and water staining to the second floor. Unit not yet safe for full occupancy."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0012",
+          "LM-GC-0083"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Major Structural"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0035",
+    "policy_number": "[masked]",
+    "date_filed": "2026-10-28",
+    "inspection_date": "2026-10-30",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Mobile",
+    "county": "Mobile County",
+    "state": "AL",
+    "form": {
+      "damage_type": "Tree Impact",
+      "occupancy_status": "Staying in home",
+      "description": "A big oak came down in the yard and the back of the house looks open to me. Everything is a mess and I'm scared to go in.",
+      "estimated_loss": 3800
+    },
+    "photo": {
+      "reference": "FPN-0023",
+      "notes": "Photos show about 20 ft of privacy fence down under the oak and gutter detached on the south side. House intact, roof and walls undamaged."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0009",
+          "LM-GC-0133"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Minor Cosmetic"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0036",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-01",
+    "inspection_date": "2026-11-06",
+    "property_type": "Mobile Home",
+    "street_address": "[masked]",
+    "city": "Pascagoula",
+    "county": "Jackson County",
+    "state": "MS",
+    "form": {
+      "damage_type": "Roof Damage",
+      "occupancy_status": "Unknown",
+      "description": "Roof is damaged and there is water everywhere in the back bedroom. Not sure if the house is okay to stay in.",
+      "estimated_loss": 88000
+    },
+    "photo": {
+      "reference": "FPN-0140",
+      "notes": "Photos show roof decking gone over the back bedroom and kitchen, sky visible from inside, ceiling collapsed in two rooms. Not safe to occupy."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0024"
+        ]
+      },
+      {
+        "type": "occupancy_unknown"
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Urgent Unlivable"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0037",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-02",
+    "inspection_date": "2026-11-06",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Gulfport",
+    "county": "Harrison County",
+    "state": "MS",
+    "form": {
+      "damage_type": "Minor Damage",
+      "occupancy_status": "Staying in home",
+      "description": "Some shingles were lost and there's a small drip in one bedroom. Thought it was minor so we are still living here.",
+      "estimated_loss": 96000
+    },
+    "photo": {
+      "reference": "FPN-0129",
+      "notes": "Photos show roof decking gone over bedroom, ceiling down in the same room, open sky visible through the attic. Structure unsafe to occupy until tarped."
+    },
+    "flags": [],
+    "reference_only": {
+      "handler_queue": "Urgent Unlivable"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0038",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-03",
+    "inspection_date": "2026-11-07",
+    "property_type": "Condo Unit",
+    "street_address": "[masked]",
+    "city": "Port Arthur",
+    "county": "Jefferson County",
+    "state": "TX",
+    "form": {
+      "damage_type": "Interior Water Damage",
+      "occupancy_status": "Relocated - hotel",
+      "description": "Water came through the unit ceiling from the floor above and ruined part of the living room. Staying at a hotel while the building fixes it.",
+      "estimated_loss": 21000
+    },
+    "photo": {
+      "reference": "FPN-0068",
+      "notes": "Photos show wet drywall to ceiling in living room and bedroom, buckled laminate flooring in one room. Contained to unit, power on, roof tarped."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0130"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Routine Repair"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0039",
+    "policy_number": "[masked]",
+    "date_filed": "2026-10-29",
+    "inspection_date": "2026-11-04",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Galveston",
+    "county": "Galveston County",
+    "state": "TX",
+    "form": {
+      "damage_type": "Flood / Water Intrusion",
+      "occupancy_status": "Unoccupied",
+      "description": "Water got into the house during the storm and the place has been empty since. Not sure how bad the floors are yet.",
+      "estimated_loss": 148000
+    },
+    "photo": {
+      "reference": "FPN-0195",
+      "notes": "Photos show rotted subfloor boards in the front rooms and water staining up the lower wall studs. Floor covering is lifted and soft underfoot."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0096"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Major Structural"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0040",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-04",
+    "inspection_date": "2026-11-09",
+    "property_type": "Duplex",
+    "street_address": "[masked]",
+    "city": "Texas City",
+    "county": "Galveston County",
+    "state": "TX",
+    "form": {
+      "damage_type": "Wind Damage",
+      "occupancy_status": "Staying in home",
+      "description": "Wind took some shingles off the roof and I can see a stain on the bedroom ceiling. We are still living here and it is manageable so far.",
+      "estimated_loss": 9600
+    },
+    "photo": {
+      "reference": "FPN-0102",
+      "notes": "Photos show a small patch of missing shingles over the rear bedroom and a dry-looking ceiling stain below it. Roof tarped at the edge with no open decking seen."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0027",
+          "LM-GC-0181"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Routine Repair"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0041",
+    "policy_number": "[masked]",
+    "date_filed": "2026-10-31",
+    "inspection_date": "2026-11-05",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Daphne",
+    "county": "Baldwin County",
+    "state": "AL",
+    "form": {
+      "damage_type": "Fence / Siding Damage",
+      "occupancy_status": "Staying in home",
+      "description": "Fence blew over in the wind and some siding on the side of the house is cracked. Otherwise the house looks fine from the street.",
+      "estimated_loss": 2900
+    },
+    "photo": {
+      "reference": "FPN-0076",
+      "notes": "Photos show about 20 ft of privacy fence down along the east side and gutter loose at the corner. Siding intact and house weathertight."
+    },
+    "flags": [],
+    "reference_only": {
+      "handler_queue": "Minor Cosmetic"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0042",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-05",
+    "inspection_date": "2026-11-10",
+    "property_type": "Condo Unit",
+    "street_address": "[masked]",
+    "city": "Biloxi",
+    "county": "Harrison County",
+    "state": "MS",
+    "form": {
+      "damage_type": "Structural Damage",
+      "occupancy_status": "Relocated - with family",
+      "description": "Unit has structural damage after the storm and the building manager says the upper section is not secure. We have moved in with my sister for now.",
+      "estimated_loss": 112000
+    },
+    "photo": {
+      "reference": "FPN-0159",
+      "notes": "Photos show a cracked load-bearing wall in the living area and partial roof loss over the top floor. Ceiling sagging in two places with daylight visible through the roof."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0176"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Major Structural"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0043",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-06",
+    "inspection_date": "2026-11-11",
+    "property_type": "Duplex",
+    "street_address": "[masked]",
+    "city": "Thibodaux",
+    "county": "Lafourche Parish",
+    "state": "LA",
+    "form": {
+      "damage_type": "Interior Water Damage",
+      "occupancy_status": "Staying in home",
+      "description": "Water came in through the ceiling on one side of the duplex and the carpet is soaked. We are still in the other half of the unit.",
+      "estimated_loss": 14800
+    },
+    "photo": {
+      "reference": "FPN-0148",
+      "notes": "Photos show wet ceiling drywall in the east unit and damp flooring along the hallway. Roof patched and power on with no structural movement seen."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0061",
+          "LM-GC-0092"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Routine Repair"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0044",
+    "policy_number": "[masked]",
+    "date_filed": "2026-10-30",
+    "inspection_date": "2026-11-03",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Dulac",
+    "county": "Terrebonne Parish",
+    "state": "LA",
+    "form": {
+      "damage_type": "Other",
+      "occupancy_status": "Relocated - shelter",
+      "description": "The whole house was lifted off its blocks and shifted sideways. We are at the shelter now and nobody has been back in since.",
+      "estimated_loss": 128000
+    },
+    "photo": {
+      "reference": "FPN-0113",
+      "notes": "Photos show exterior walls displaced and a section of floor framing exposed. Standing water around the foundation and structure unsafe to enter."
+    },
+    "flags": [],
+    "reference_only": {
+      "handler_queue": "Urgent Unlivable"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0045",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-07",
+    "inspection_date": "2026-11-10",
+    "property_type": "Mobile Home",
+    "street_address": "[masked]",
+    "city": "Cameron",
+    "county": "Cameron Parish",
+    "state": "LA",
+    "form": {
+      "damage_type": "Flood / Water Intrusion",
+      "occupancy_status": "Relocated - shelter",
+      "description": "Floodwater came up to the floor level inside the unit and everything is ruined. We have had to leave for the shelter in town.",
+      "estimated_loss": 64500
+    },
+    "photo": {
+      "reference": "FPN-0031",
+      "notes": "Photos show a water line about four feet up the interior walls and one exterior wall gone at the rear. Floor soaked and unit cannot be occupied."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0018"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Urgent Unlivable"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0046",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-02",
+    "inspection_date": "2026-11-06",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Pensacola",
+    "county": "Escambia County",
+    "state": "FL",
+    "form": {
+      "damage_type": "Tree Impact",
+      "occupancy_status": "Staying in home",
+      "description": "A large oak limb came down on the roof and went through into the attic. The hole is small but it is raining in the back room.",
+      "estimated_loss": 24500
+    },
+    "photo": {
+      "reference": "FPN-0049",
+      "notes": "Photos show a small hole in the roof where the limb struck and wet attic insulation below. Limb removed from site with decking intact around the opening."
+    },
+    "flags": [],
+    "reference_only": {
+      "handler_queue": "Routine Repair"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0047",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-03",
+    "inspection_date": "2026-11-08",
+    "property_type": "Condo Unit",
+    "street_address": "[masked]",
+    "city": "Panama City Beach",
+    "county": "Bay County",
+    "state": "FL",
+    "form": {
+      "damage_type": "Wind Damage",
+      "occupancy_status": "Unknown",
+      "description": "Wind took out some of the screens on the balcony and they are torn up. Gutter may be bent too but I have not checked it. Unit is fine otherwise.",
+      "estimated_loss": 4100
+    },
+    "photo": {
+      "reference": "FPN-0177",
+      "notes": "Photos show two balcony screens torn and a bent gutter run on the east side of the unit. Interior not photographed; no water staining visible from exterior."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0026",
+          "LM-GC-0150",
+          "LM-GC-0170"
+        ]
+      },
+      {
+        "type": "occupancy_unknown"
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Minor Cosmetic"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0048",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-05",
+    "inspection_date": "2026-11-10",
+    "property_type": "Townhouse",
+    "street_address": "[masked]",
+    "city": "Mobile",
+    "county": "Mobile County",
+    "state": "AL",
+    "form": {
+      "damage_type": "Structural Damage",
+      "occupancy_status": "Relocated - hotel",
+      "description": "The wall on the side of the unit moved and the ceiling in the back bedroom is sagging. We are staying at a hotel until someone looks at it.",
+      "estimated_loss": 58000
+    },
+    "photo": {
+      "reference": "FPN-0088",
+      "notes": "Photos show exterior wall bowed outward on the north side with sheathing lost at two bays and ceiling sag visible through an open gap. Roof line appears intact."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0030"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Major Structural"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0049",
+    "policy_number": "[masked]",
+    "date_filed": "2026-10-29",
+    "inspection_date": "2026-11-02",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Foley",
+    "county": "Baldwin County",
+    "state": "AL",
+    "form": {
+      "damage_type": "Roof Damage",
+      "occupancy_status": "Staying in home",
+      "description": "Shingles came off the roof over the kitchen and water is coming through the ceiling when it rains. We have a bucket under it for now and are still living here.",
+      "estimated_loss": 19800
+    },
+    "photo": {
+      "reference": "FPN-0120",
+      "notes": "Photos show a blue tarp over the kitchen section of roof and a ceiling stain that is dry at time of inspection. Shingles missing across the rear slope, no decking exposed."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0019",
+          "LM-GC-0154"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Routine Repair"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0050",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-08",
+    "inspection_date": "2026-11-12",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Bay St. Louis",
+    "county": "Hancock County",
+    "state": "MS",
+    "form": {
+      "damage_type": "Flood / Water Intrusion",
+      "occupancy_status": "Relocated - with family",
+      "description": "Water got into the crawl space during the storm and is still sitting under the house. Smell is bad and we moved in with my sister until it dries out.",
+      "estimated_loss": 11200
+    },
+    "photo": {
+      "reference": "FPN-0054",
+      "notes": "Photos show standing water in the crawl space to about six inches and wet fiberglass insulation hanging from the joists. Floor framing above appears dry and sound."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0122",
+          "LM-GC-0140"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Routine Repair"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0051",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-09",
+    "inspection_date": "2026-11-14",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Lake Charles",
+    "county": "Calcasieu Parish",
+    "state": "LA",
+    "form": {
+      "damage_type": "Fence / Siding Damage",
+      "occupancy_status": "Staying in home",
+      "description": "The back wall of the house is gone and we have been sleeping in the car with the kids since the storm. Please send somebody out today.",
+      "estimated_loss": 2100
+    },
+    "photo": {
+      "reference": "FPN-0191",
+      "notes": "Photos show about 20 ft of wooden privacy fence down on the south side and a gutter pulled loose from the fascia. House walls and roof intact, no interior access needed."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0003",
+          "LM-GC-0087"
+        ]
+      },
+      {
+        "type": "occupancy_does_not_match_description"
+      },
+      {
+        "type": "city_spelling_changed"
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Minor Cosmetic"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0052",
+    "policy_number": "[masked]",
+    "date_filed": "2026-10-30",
+    "inspection_date": "2026-11-04",
+    "property_type": "Townhouse",
+    "street_address": "[masked]",
+    "city": "New Orleans",
+    "county": "Orleans Parish",
+    "state": "LA",
+    "form": {
+      "damage_type": "Interior Water Damage",
+      "occupancy_status": "Staying in home",
+      "description": "Water came in through the front windows and sat in the living room and kitchen for two days. Floors are soft and the drywall is coming off the lower walls.",
+      "estimated_loss": 36000
+    },
+    "photo": {
+      "reference": "FPN-0060",
+      "notes": "Photos show wet drywall to about 24 inches on the lower walls of living room and kitchen and floor planks warped in both rooms. Roof and exterior envelope appear intact."
+    },
+    "flags": [],
+    "reference_only": {
+      "handler_queue": "Routine Repair"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0053",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-10",
+    "inspection_date": "2026-11-13",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Kenner",
+    "county": "Jefferson Parish",
+    "state": "LA",
+    "form": {
+      "damage_type": "Other",
+      "occupancy_status": "Relocated - hotel",
+      "description": "Garage and shed are destroyed, the roof of the garage came down onto the car. Main house seems okay from outside but we are at a hotel for now.",
+      "estimated_loss": 158000
+    },
+    "photo": {
+      "reference": "FPN-0108",
+      "notes": "Photos show garage collapsed with roof framing on the ground and shed fully destroyed. Main house appears intact on the exterior, with no visible roof loss."
+    },
+    "flags": [],
+    "reference_only": {
+      "handler_queue": "Major Structural"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0054",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-11",
+    "inspection_date": "2026-11-14",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Panama City",
+    "county": "Bay County",
+    "state": "FL",
+    "form": {
+      "damage_type": "Minor Damage",
+      "occupancy_status": "Staying in home",
+      "description": "Fence boards blew off in the wind, a couple of panels on the side near the driveway. Nothing else I can see, the rest of the house looks fine from the street.",
+      "estimated_loss": 1800
+    },
+    "photo": {
+      "reference": "FPN-0144",
+      "notes": "Photos show two fence panels down on the west side and a loose soffit board at the eave. No roof, window or wall damage visible in the photos."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0013",
+          "LM-GC-0085",
+          "LM-GC-0110",
+          "LM-GC-0114",
+          "LM-GC-0173"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Minor Cosmetic"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0055",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-06",
+    "inspection_date": "2026-11-12",
+    "property_type": "Mobile Home",
+    "street_address": "[masked]",
+    "city": "Nederland",
+    "county": "Jefferson County",
+    "state": "TX",
+    "form": {
+      "damage_type": "Wind Damage",
+      "occupancy_status": "Relocated - with family",
+      "description": "Wind lifted several roof panels on the mobile home and rain has come in through the ceiling. Wet carpet in the back bedroom. We are staying with my sister for now.",
+      "estimated_loss": 12400
+    },
+    "photo": {
+      "reference": "FPN-0083",
+      "notes": "Photos show torn skirting along the north and east sides and wet carpet in the rear bedroom. Roof panels loose at the ridge, no open decking seen. Power on."
+    },
+    "flags": [],
+    "reference_only": {
+      "handler_queue": "Routine Repair"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0056",
+    "policy_number": "[masked]",
+    "date_filed": "2026-10-28",
+    "inspection_date": "2026-10-31",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Lake Charles",
+    "county": "Calcasieu Parish",
+    "state": "LA",
+    "form": {
+      "damage_type": "Roof Damage",
+      "occupancy_status": "Staying in home",
+      "description": "Water is coming through the roof above the back bedroom and the ceiling is soft. Roof leak, a tarp might be needed.",
+      "estimated_loss": 96400
+    },
+    "photo": {
+      "reference": "FPN-0143",
+      "notes": "Photos show roof decking open over the back bedroom, sky visible from inside, and ceiling collapsed in one corner. Not safe to occupy."
+    },
+    "flags": [
+      {
+        "type": "repeated_address",
+        "other_claims": [
+          "LM-GC-0031"
+        ]
+      },
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0144"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Urgent Unlivable"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0057",
+    "policy_number": "[masked]",
+    "date_filed": "2026-10-29",
+    "inspection_date": "2026-11-02",
+    "property_type": "Mobile Home",
+    "street_address": "[masked]",
+    "city": "Houma",
+    "county": "Terrebonne Parish",
+    "state": "LA",
+    "form": {
+      "damage_type": "Flood / Water Intrusion",
+      "occupancy_status": "Relocated - with family",
+      "description": "Water came up into the house and has not drained since the storm. Everything on the floor is ruined and there is a bad smell.",
+      "estimated_loss": 91500
+    },
+    "photo": {
+      "reference": "FPN-0022",
+      "notes": "Photos show standing water in two rooms, mold on the lower walls and wet subfloor under the flooring. Home not safe to occupy."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0147"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Urgent Unlivable"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0058",
+    "policy_number": "[masked]",
+    "date_filed": "2026-10-30",
+    "inspection_date": "2026-11-04",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Gulfport",
+    "county": "Harrison County",
+    "state": "MS",
+    "form": {
+      "damage_type": "Wind Damage",
+      "occupancy_status": "Staying in home",
+      "description": "Wind took part of the privacy fence on the back side and bent a section of the panels. Looks like it needs replacing.",
+      "estimated_loss": 4100
+    },
+    "photo": {
+      "reference": "FPN-0187",
+      "notes": "Photos show 20 ft of privacy fence down on the south side and a bent gate. House intact, no roof or wall damage seen."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0032",
+          "LM-GC-0146"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Minor Cosmetic"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0059",
+    "policy_number": "[masked]",
+    "date_filed": "2026-10-30",
+    "inspection_date": "2026-11-05",
+    "property_type": "Townhouse",
+    "street_address": "[masked]",
+    "city": "Mobile",
+    "county": "Mobile County",
+    "state": "AL",
+    "form": {
+      "damage_type": "Interior Water Damage",
+      "occupancy_status": "Relocated - hotel",
+      "description": "Ceiling leaked in one bedroom during the storm and the carpet is wet near the window. We stayed somewhere else while it dries.",
+      "estimated_loss": 9800
+    },
+    "photo": {
+      "reference": "FPN-0061",
+      "notes": "Photos show drywall stain on the bedroom ceiling and wet carpet, with water contained to one room. Roof patched, home livable after drying."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0115",
+          "LM-GC-0145"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Routine Repair"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0060",
+    "policy_number": "[masked]",
+    "date_filed": "2026-10-31",
+    "inspection_date": "2026-11-06",
+    "property_type": "Condo Unit",
+    "street_address": "[masked]",
+    "city": "Galveston",
+    "county": "Galveston County",
+    "state": "TX",
+    "form": {
+      "damage_type": "Wind Damage",
+      "occupancy_status": "Relocated - shelter",
+      "description": "Wind tore off part of the balcony railing and the glass doors on the balcony are cracked. The unit does not feel safe right now.",
+      "estimated_loss": 74500
+    },
+    "photo": {
+      "reference": "FPN-0109",
+      "notes": "Photos show partial roof loss over the top floor and an opening in the exterior wall on the balcony side. Unit not safe to occupy."
+    },
+    "flags": [],
+    "reference_only": {
+      "handler_queue": "Major Structural"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0061",
+    "policy_number": "[masked]",
+    "date_filed": "2026-10-31",
+    "inspection_date": "2026-11-03",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "New Orleans",
+    "county": "Orleans Parish",
+    "state": "LA",
+    "form": {
+      "damage_type": "Minor Damage",
+      "occupancy_status": "Staying in home",
+      "description": "Just a little water coming in over the stove area, I think it's only a few shingles. We're staying put and it's not too bad.",
+      "estimated_loss": 14200
+    },
+    "photo": {
+      "reference": "FPN-0148",
+      "notes": "Photos show open roof decking over the kitchen with sky visible from inside, ceiling collapsed over the counter, standing water on the floor. Not safe to occupy."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0043",
+          "LM-GC-0092"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Urgent Unlivable"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0062",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-01",
+    "inspection_date": "2026-11-07",
+    "property_type": "Townhouse",
+    "street_address": "[masked]",
+    "city": "Metairie",
+    "county": "Jefferson Parish",
+    "state": "LA",
+    "form": {
+      "damage_type": "Flood / Water Intrusion",
+      "occupancy_status": "Unoccupied",
+      "description": "Water came in from the street side of the lower unit during the surge and has not fully drained. We have moved out until it is dried out.",
+      "estimated_loss": 36400
+    },
+    "photo": {
+      "reference": "FPN-0006",
+      "notes": "Photos show drywall cut out to about four feet along the lower walls and subfloor soft and wet in both bedrooms. Mold smell noted, unit unoccupied."
+    },
+    "flags": [],
+    "reference_only": {
+      "handler_queue": "Major Structural"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0063",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-01",
+    "inspection_date": "2026-11-08",
+    "property_type": "Mobile Home",
+    "street_address": "[masked]",
+    "city": "Cameron",
+    "county": "Cameron Parish",
+    "state": "LA",
+    "form": {
+      "damage_type": "Roof Damage",
+      "occupancy_status": "Relocated - with family",
+      "description": "Roof came off the north side of the trailer in the wind and we have a blue tarp on it for now. We are staying with my sister in Lake Charles.",
+      "estimated_loss": 52000
+    },
+    "photo": {
+      "reference": "FPN-0175",
+      "notes": "Photos show mobile home roof panels peeled back on the north half, interior walls exposed to the weather and insulation soaked. Unit not habitable."
+    },
+    "flags": [],
+    "reference_only": {
+      "handler_queue": "Urgent Unlivable"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0064",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-02",
+    "inspection_date": "2026-11-04",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Pascagoula",
+    "county": "Jackson County",
+    "state": "MS",
+    "form": {
+      "damage_type": "Fence / Siding Damage",
+      "occupancy_status": "Staying in home",
+      "description": "Back wall siding is damaged from the storm and I can see boards hanging loose along the bottom edge of the rear of the house. Nothing inside looks wet.",
+      "estimated_loss": 2600
+    },
+    "photo": {
+      "reference": "FPN-0093",
+      "notes": "Photos show siding panels loose on the back wall and the gutter pulled free from the eave on the same side. Interior ceiling and walls are dry and the house is intact."
+    },
+    "flags": [],
+    "reference_only": {
+      "handler_queue": "Minor Cosmetic"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0065",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-02",
+    "inspection_date": "2026-11-09",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Pensacola",
+    "county": "Escambia County",
+    "state": "FL",
+    "form": {
+      "damage_type": "Tree Impact",
+      "occupancy_status": "Staying in home",
+      "description": "A large limb came down off the oak in the back yard and went through the roof right over the upstairs bedroom. We have a hole in the ceiling and rain got in.",
+      "estimated_loss": 27800
+    },
+    "photo": {
+      "reference": "FPN-0134",
+      "notes": "Photos show a tree limb through the roof decking over the second bedroom with the ceiling below fallen in. Roof is open and the room is not safe to occupy."
+    },
+    "flags": [],
+    "reference_only": {
+      "handler_queue": "Major Structural"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0066",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-03",
+    "inspection_date": "2026-11-10",
+    "property_type": "Condo Unit",
+    "street_address": "[masked]",
+    "city": "Gulf Shores",
+    "county": "Baldwin County",
+    "state": "AL",
+    "form": {
+      "damage_type": "Interior Water Damage",
+      "occupancy_status": "Staying in home",
+      "description": "Water is coming through the hallway ceiling after the rain and there is a brown stain that keeps growing. We think it is coming from the roof somewhere above.",
+      "estimated_loss": 12600
+    },
+    "photo": {
+      "reference": "FPN-0168",
+      "notes": "Photos show a contained water stain on the hallway ceiling with no sagging or buckling. Roof has been tarped and the unit is livable."
+    },
+    "flags": [],
+    "reference_only": {
+      "handler_queue": "Routine Repair"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0067",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-03",
+    "inspection_date": "2026-11-11",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Thibodaux",
+    "county": "Lafourche Parish",
+    "state": "LA",
+    "form": {
+      "damage_type": "Structural Damage",
+      "occupancy_status": "Relocated - hotel",
+      "description": "The outside wall on the side of the house is cracked all the way up and the whole house feels like it has moved off the foundation. The front porch has pulled away.",
+      "estimated_loss": 118000
+    },
+    "photo": {
+      "reference": "FPN-0052",
+      "notes": "Photos show exterior wall racking out of plumb and a cracked foundation line on the north side. Front porch has collapsed away from the house and the structure is shifted."
+    },
+    "flags": [],
+    "reference_only": {
+      "handler_queue": "Major Structural"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0068",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-04",
+    "inspection_date": "2026-11-12",
+    "property_type": "Mobile Home",
+    "street_address": "[masked]",
+    "city": "Biloxi",
+    "county": "Harrison County",
+    "state": "MS",
+    "form": {
+      "damage_type": "Wind Damage",
+      "occupancy_status": "Relocated - shelter",
+      "description": "The wind tore off part of the siding and I think the roof lost a big section over the front half. It is a mobile home so I am worried about it moving.",
+      "estimated_loss": 128000
+    },
+    "photo": {
+      "reference": "FPN-0121",
+      "notes": "Photos show a large open section of roof over the front half with sky visible through the rafters. Siding stripped on two walls and the unit is not safe to occupy."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0104"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Urgent Unlivable"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0069",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-05",
+    "inspection_date": "2026-11-08",
+    "property_type": "Duplex",
+    "street_address": "[masked]",
+    "city": "Panama City Beach",
+    "county": "Bay County",
+    "state": "FL",
+    "form": {
+      "damage_type": "Flood / Water Intrusion",
+      "occupancy_status": "Relocated - hotel",
+      "description": "Water came up into the lower floor of the duplex and everything on the ground level is soaked. The upstairs side looks dry but the walls downstairs are bad.",
+      "estimated_loss": 44200
+    },
+    "photo": {
+      "reference": "FPN-0084",
+      "notes": "Photos show wet drywall and baseboards on the lower level of the duplex with water lines above the floor. Roof is intact and the upper unit shows no water damage."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0158"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Routine Repair"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0070",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-07",
+    "inspection_date": "2026-11-13",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Port Arthur",
+    "county": "Jefferson County",
+    "state": "TX",
+    "form": {
+      "damage_type": "Roof Damage",
+      "occupancy_status": "Staying in home",
+      "description": "Part of the roof over the back bedroom is damaged and I can see daylight in the attic. We put a tarp over it but it is still leaking when it rains.",
+      "estimated_loss": 52300
+    },
+    "photo": {
+      "reference": "FPN-0170",
+      "notes": "Photos show missing roof decking over the back bedroom and wet attic insulation below. Tarp is in place but the roof is not sealed and the attic is saturated."
+    },
+    "flags": [],
+    "reference_only": {
+      "handler_queue": "Major Structural"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0071",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-08",
+    "inspection_date": "2026-11-12",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Mobile",
+    "county": "Mobile County",
+    "state": "AL",
+    "form": {
+      "damage_type": "Minor Damage",
+      "occupancy_status": "Staying in home",
+      "description": "Gutters on the south side got pulled loose in the wind. Looks like minor damage and we are staying in the house.",
+      "estimated_loss": 2100
+    },
+    "photo": {
+      "reference": "FPN-0029",
+      "notes": "Photos show gutter run pulled loose from the fascia on the south side and hanging down. Roof and siding look intact from the ground."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0022",
+          "LM-GC-0128"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Minor Cosmetic"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0072",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-08",
+    "inspection_date": "2026-11-09",
+    "property_type": "Mobile Home",
+    "street_address": "[masked]",
+    "city": "Bay St. Louis",
+    "county": "Hancock County",
+    "state": "MS",
+    "form": {
+      "damage_type": "Interior Water Damage",
+      "occupancy_status": "Relocated - with family",
+      "description": "Water came up on the bathroom floor during the storm and the floor is soft by the toilet. We have moved in with family for now.",
+      "estimated_loss": 9400
+    },
+    "photo": {
+      "reference": "FPN-0111",
+      "notes": "Photos show soft subfloor at the toilet in the bathroom and some warping in the hall. No roof damage visible on the unit."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0180"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Routine Repair"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0073",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-10",
+    "inspection_date": "2026-11-14",
+    "property_type": "Townhouse",
+    "street_address": "[masked]",
+    "city": "Lake Charles",
+    "county": "Calcasieu Parish",
+    "state": "LA",
+    "form": {
+      "damage_type": "Roof Damage",
+      "occupancy_status": "Staying in home",
+      "description": "A few shingles blew off the roof during the storm and we can see some missing near the back edge. We are still living in the townhouse.",
+      "estimated_loss": 7400
+    },
+    "photo": {
+      "reference": "FPN-0198",
+      "notes": "Photos show shingle loss across the back slope and a small attic leak that appears contained. Ceilings below are dry and no sagging."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0138",
+          "LM-GC-0159"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Routine Repair"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0074",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-10",
+    "inspection_date": "2026-11-12",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "League City",
+    "county": "Galveston County",
+    "state": "TX",
+    "form": {
+      "damage_type": "Flood / Water Intrusion",
+      "occupancy_status": "Unoccupied",
+      "description": "Flood water reached the first floor of the house during the surge and it has not drained. Nobody is living there right now.",
+      "estimated_loss": 136000
+    },
+    "photo": {
+      "reference": "FPN-0014",
+      "notes": "Photos show standing water across the first floor and open wall cavities where drywall was pulled down. Not safe to enter without shoring."
+    },
+    "flags": [],
+    "reference_only": {
+      "handler_queue": "Urgent Unlivable"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0075",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-04",
+    "inspection_date": "2026-11-05",
+    "property_type": "Duplex",
+    "street_address": "[masked]",
+    "city": "Kenner",
+    "county": "Jefferson Parish",
+    "state": "LA",
+    "form": {
+      "damage_type": "Wind Damage",
+      "occupancy_status": "Staying in home",
+      "description": "The back half of the house is gone from the wind and there is nothing left of the rear rooms. Please send help as soon as possible.",
+      "estimated_loss": 3900
+    },
+    "photo": {
+      "reference": "FPN-0067",
+      "notes": "Photos show fence panels down along the back line and two window screens torn. House intact with roof and walls in place."
+    },
+    "flags": [],
+    "reference_only": {
+      "handler_queue": "Minor Cosmetic"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0076",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-12",
+    "inspection_date": "2026-11-14",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Pensacola",
+    "county": "Escambia County",
+    "state": "FL",
+    "form": {
+      "damage_type": "Structural Damage",
+      "occupancy_status": "Relocated - with family",
+      "description": "The slab has cracked across the living room and the front wall looks like it has moved. We cannot stay in the house with it like this.",
+      "estimated_loss": 89600
+    },
+    "photo": {
+      "reference": "FPN-0130",
+      "notes": "Photos show foundation shifted with the slab out of level and the front wall out of plumb. Doors will not close and the structure is unsafe to occupy."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0091",
+          "LM-GC-0175"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Major Structural"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0077",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-13",
+    "inspection_date": "2026-11-15",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Fairhope",
+    "county": "Baldwin County",
+    "state": "AL",
+    "form": {
+      "damage_type": "Roof Damage",
+      "occupancy_status": "Relocated - hotel",
+      "description": "Roof was damaged on the north side of the house in the storm and I can see daylight in one spot. Not sure how bad the rest is.",
+      "estimated_loss": 9200
+    },
+    "photo": {
+      "reference": "FPN-0001",
+      "notes": "Photos show ridge cap lifted on the north slope and a few shingles missing near the peak. Decking not exposed and interior dry."
+    },
+    "flags": [],
+    "reference_only": {
+      "handler_queue": "Routine Repair"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0078",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-14",
+    "inspection_date": "2026-11-16",
+    "property_type": "Condo Unit",
+    "street_address": "[masked]",
+    "city": "Ocean Springs",
+    "county": "Jackson County",
+    "state": "MS",
+    "form": {
+      "damage_type": "Interior Water Damage",
+      "occupancy_status": "Relocated - with family",
+      "description": "There is a ceiling stain in the condo and the paint is bubbling. The unit above may have leaked, not sure yet.",
+      "estimated_loss": 15600
+    },
+    "photo": {
+      "reference": "FPN-0158",
+      "notes": "Photos show water spread through the unit with wet walls on two sides and ceiling staining in the main room. Drywall soft to the touch."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0020",
+          "LM-GC-0101",
+          "LM-GC-0148",
+          "LM-GC-0166"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Routine Repair"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0079",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-15",
+    "inspection_date": "2026-11-16",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "New Orleans",
+    "county": "Orleans Parish",
+    "state": "LA",
+    "form": {
+      "damage_type": "Tree Impact",
+      "occupancy_status": "Staying in home",
+      "description": "A big oak came down in the wind and hit the side of the garage. I think the garage is damaged and part of the fence is gone. We are still staying here.",
+      "estimated_loss": 5200
+    },
+    "photo": {
+      "reference": "FPN-0045",
+      "notes": "Photos show oak limbs across the back yard and two fence panels down on the west side. Garage roof intact, no opening to the house. Home livable."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0125"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Minor Cosmetic"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0080",
+    "policy_number": "[masked]",
+    "date_filed": "2026-10-28",
+    "inspection_date": "2026-11-03",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Lake Charles",
+    "county": "Calcasieu Parish",
+    "state": "LA",
+    "form": {
+      "damage_type": "Roof Damage",
+      "occupancy_status": "Staying in home",
+      "description": "Some shingles came off the back of the house and there is a damp spot on the bedroom ceiling. We are still staying here for now, but it looks worse than we first thought.",
+      "estimated_loss": 52300
+    },
+    "photo": {
+      "reference": "FPN-0152",
+      "notes": "Photos show partial roof decking gone over the main bedroom, sky visible from inside, and a tarp over the remaining section. Interior wet in one room. Roof not safe to occupy."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0127",
+          "LM-GC-0171"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Major Structural"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0081",
+    "policy_number": "[masked]",
+    "date_filed": "2026-10-28",
+    "inspection_date": "2026-11-01",
+    "property_type": "Mobile Home",
+    "street_address": "[masked]",
+    "city": "Houma",
+    "county": "Terrebonne Parish",
+    "state": "LA",
+    "form": {
+      "damage_type": "Flood / Water Intrusion",
+      "occupancy_status": "Relocated - shelter",
+      "description": "Water came inside the trailer during the surge and has not drained. We are at the shelter in Houma with the kids until somebody can look at it.",
+      "estimated_loss": 118400
+    },
+    "photo": {
+      "reference": "FPN-0127",
+      "notes": "Photos show standing water residue across the floors of a single-wide mobile home, subfloor soft near the entry, and no power to the unit. Not habitable."
+    },
+    "flags": [],
+    "reference_only": {
+      "handler_queue": "Urgent Unlivable"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0082",
+    "policy_number": "[masked]",
+    "date_filed": "2026-10-29",
+    "inspection_date": "2026-11-05",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Galveston",
+    "county": "Galveston County",
+    "state": "TX",
+    "form": {
+      "damage_type": "Minor Damage",
+      "occupancy_status": "Staying in home",
+      "description": "Looks like minor damage to me, a few shingles and some water on the ceiling. We have not moved out and plan to stay in the house.",
+      "estimated_loss": 93600
+    },
+    "photo": {
+      "reference": "FPN-0186",
+      "notes": "Photos show roof open over two rooms with daylight visible through the decking, and the framing at the north wall shifted. Structure unsafe to enter."
+    },
+    "flags": [
+      {
+        "type": "repeated_address",
+        "other_claims": [
+          "LM-GC-0167"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Urgent Unlivable"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0083",
+    "policy_number": "[masked]",
+    "date_filed": "2026-10-29",
+    "inspection_date": "2026-11-06",
+    "property_type": "Townhouse",
+    "street_address": "[masked]",
+    "city": "Mobile",
+    "county": "Mobile County",
+    "state": "AL",
+    "form": {
+      "damage_type": "Wind Damage",
+      "occupancy_status": "Relocated - with family",
+      "description": "Wind tore off some vinyl siding on the back side and broke one window upstairs. Rain got in around the frame so there is some staining on the wall.",
+      "estimated_loss": 9800
+    },
+    "photo": {
+      "reference": "FPN-0161",
+      "notes": "Photos show vinyl siding missing on the rear elevation and one upstairs window broken. Interior water staining on the wall beneath it is contained to that room. Roof intact."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0012",
+          "LM-GC-0034"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Routine Repair"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0084",
+    "policy_number": "[masked]",
+    "date_filed": "2026-10-30",
+    "inspection_date": "2026-11-07",
+    "property_type": "Mobile Home",
+    "street_address": "[masked]",
+    "city": "Waveland",
+    "county": "Hancock County",
+    "state": "MS",
+    "form": {
+      "damage_type": "Tree Impact",
+      "occupancy_status": "Relocated - hotel",
+      "description": "An oak limb came down onto the roof of the trailer during the storm. There is a hole where it hit and water has been coming through into the front bedroom.",
+      "estimated_loss": 27400
+    },
+    "photo": {
+      "reference": "FPN-0133",
+      "notes": "Photos show a tarped hole in the mobile home roof where the limb struck and a wet, discolored ceiling in one bedroom. Limb removed from the roof. Contents not yet assessed."
+    },
+    "flags": [],
+    "reference_only": {
+      "handler_queue": "Routine Repair"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0085",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-01",
+    "inspection_date": "2026-11-10",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Pascagoula",
+    "county": "Jackson County",
+    "state": "MS",
+    "form": {
+      "damage_type": "Fence / Siding Damage",
+      "occupancy_status": "Staying in home",
+      "description": "Wind took the gutter off the house and blew the back fence over. Nothing inside looks wet, so we are still staying in the house.",
+      "estimated_loss": 4800
+    },
+    "photo": {
+      "reference": "FPN-0144",
+      "notes": "Photos show gutter detached and hanging on the south side and about 20 ft of privacy fence leaning. House intact, no interior damage visible."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0013",
+          "LM-GC-0054",
+          "LM-GC-0110",
+          "LM-GC-0114",
+          "LM-GC-0173"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Minor Cosmetic"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0086",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-03",
+    "inspection_date": "2026-11-07",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Thibodaux",
+    "county": "Lafourche Parish",
+    "state": "LA",
+    "form": {
+      "damage_type": "Flood / Water Intrusion",
+      "occupancy_status": "Staying in home",
+      "description": "A few inches of water came in during the storm but it has drained now. Floors are damp and there is a bit of mud by the back door. We are staying put.",
+      "estimated_loss": 58300
+    },
+    "photo": {
+      "reference": "FPN-0163",
+      "notes": "Photos show soft subfloor in the living room and cracked drywall along the lower wall, with moisture lines above the baseboard. Floors need lifting before the home is safe."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0136",
+          "LM-GC-0169"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Major Structural"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0087",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-03",
+    "inspection_date": "2026-11-12",
+    "property_type": "Townhouse",
+    "street_address": "[masked]",
+    "city": "Galveston",
+    "county": "Galveston County",
+    "state": "TX",
+    "form": {
+      "damage_type": "Roof Damage",
+      "occupancy_status": "Relocated - hotel",
+      "description": "Roof lost panels on the end unit during the storm and water is coming into the upstairs bedroom. Tarp is on one corner but we need help soon.",
+      "estimated_loss": 66100
+    },
+    "photo": {
+      "reference": "FPN-0191",
+      "notes": "Photos show roof decking exposed over the end unit with a tarp on one corner and two shingle courses missing along the ridge. Structure not safe to occupy."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0003",
+          "LM-GC-0051"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Major Structural"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0088",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-04",
+    "inspection_date": "2026-11-06",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Fairhope",
+    "county": "Baldwin County",
+    "state": "AL",
+    "form": {
+      "damage_type": "Fence / Siding Damage",
+      "occupancy_status": "Staying in home",
+      "description": "Back of the house is destroyed. Fence is gone and the siding is hanging off in places. Need someone out as soon as possible.",
+      "estimated_loss": 2950
+    },
+    "photo": {
+      "reference": "FPN-0135",
+      "notes": "Photos show only fence and siding damage on the south side with roughly 30 ft of privacy fence down and vinyl siding cracked. House intact and roof sound."
+    },
+    "flags": [],
+    "reference_only": {
+      "handler_queue": "Minor Cosmetic"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0089",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-04",
+    "inspection_date": "2026-11-10",
+    "property_type": "Mobile Home",
+    "street_address": "[masked]",
+    "city": "Cameron",
+    "county": "Cameron Parish",
+    "state": "LA",
+    "form": {
+      "damage_type": "Structural Damage",
+      "occupancy_status": "Relocated - with family",
+      "description": "Mobile home moved off its blocks in the wind and the floor feels like it is sinking on one side. Doors will not close right.",
+      "estimated_loss": 124700
+    },
+    "photo": {
+      "reference": "FPN-0166",
+      "notes": "Photos show floor framing cracked under the living room and skirting torn away on the north side. Home shifted about a foot off blocks and is not safe to enter."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0015",
+          "LM-GC-0153"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Major Structural"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0090",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-05",
+    "inspection_date": "2026-11-13",
+    "property_type": "Condo Unit",
+    "street_address": "[masked]",
+    "city": "Mobile",
+    "county": "Mobile County",
+    "state": "AL",
+    "form": {
+      "damage_type": "Interior Water Damage",
+      "occupancy_status": "Staying in home",
+      "description": "Bathroom ceiling is dripping after the storm and water is coming through the light fixture. We are still staying in the house for now.",
+      "estimated_loss": 11500
+    },
+    "photo": {
+      "reference": "FPN-0197",
+      "notes": "Photos show water stain and one soft spot on the bathroom ceiling, with a damp patch spreading along the wall. Contained leak, home livable."
+    },
+    "flags": [],
+    "reference_only": {
+      "handler_queue": "Routine Repair"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0091",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-05",
+    "inspection_date": "2026-11-11",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Port Arthur",
+    "county": "Jefferson County",
+    "state": "TX",
+    "form": {
+      "damage_type": "Other",
+      "occupancy_status": "Staying in home",
+      "description": "Shed roof came off in the storm and debris is across the yard. The house itself looks fine from outside and the interior seems dry.",
+      "estimated_loss": 96500
+    },
+    "photo": {
+      "reference": "FPN-0130",
+      "notes": "Photos show outbuilding roof lost and shed walls racked; main house interior dry with no water intrusion noted. Main dwelling livable."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0076",
+          "LM-GC-0175"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Routine Repair"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0092",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-06",
+    "inspection_date": "2026-11-14",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Lake Charles",
+    "county": "Calcasieu Parish",
+    "state": "LA",
+    "form": {
+      "damage_type": "Roof Damage",
+      "occupancy_status": "Staying in home",
+      "description": "Several shingles torn off the back slope and there is a small leak over the kitchen sink area. Patched it with a tarp for now.",
+      "estimated_loss": 31200
+    },
+    "photo": {
+      "reference": "FPN-0148",
+      "notes": "Photos show a patched leak at the kitchen ceiling and sheathing dry on the underside of the deck. Roof repair needed but home is livable."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0043",
+          "LM-GC-0061"
+        ]
+      },
+      {
+        "type": "city_spelling_changed"
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Routine Repair"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0093",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-07",
+    "inspection_date": "2026-11-09",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Panama City",
+    "county": "Bay County",
+    "state": "FL",
+    "form": {
+      "damage_type": "Tree Impact",
+      "occupancy_status": "Staying in home",
+      "description": "Tree branch came down onto the screen porch and damaged the screens and railing. Porch is unusable until fixed.",
+      "estimated_loss": 5600
+    },
+    "photo": {
+      "reference": "FPN-0157",
+      "notes": "Photos show screen panels torn out on two sides and porch rail bent where the limb struck. Roof and main house unaffected."
+    },
+    "flags": [],
+    "reference_only": {
+      "handler_queue": "Minor Cosmetic"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0094",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-07",
+    "inspection_date": "2026-11-14",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Metairie",
+    "county": "Jefferson Parish",
+    "state": "LA",
+    "form": {
+      "damage_type": "Structural Damage",
+      "occupancy_status": "Relocated - with family",
+      "description": "Walls are cracked and the house is not safe to be in. We are staying with family until someone can look at it.",
+      "estimated_loss": 148200
+    },
+    "photo": {
+      "reference": "FPN-0174",
+      "notes": "Photos show roof gone over two bedrooms with sky visible from inside and wall plaster cracked through. Not safe to occupy and needs emergency tarp now."
+    },
+    "flags": [],
+    "reference_only": {
+      "handler_queue": "Urgent Unlivable"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0095",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-08",
+    "inspection_date": "2026-11-15",
+    "property_type": "Townhouse",
+    "street_address": "[masked]",
+    "city": "Houma",
+    "county": "Terrebonne Parish",
+    "state": "LA",
+    "form": {
+      "damage_type": "Roof Damage",
+      "occupancy_status": "Staying in home",
+      "description": "Roof patch that we put on after the storm is failing now that it has rained. Water is coming through, and there is a stain on the bedroom ceiling. The tarp is still up on one section.",
+      "estimated_loss": 7900
+    },
+    "photo": {
+      "reference": "FPN-0139",
+      "notes": "Photos show a small water stain on the bedroom ceiling below the failing roof patch, and a blue tarp still covering one section of the roof. No other interior damage visible."
+    },
+    "flags": [],
+    "reference_only": {
+      "handler_queue": "Routine Repair"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0096",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-09",
+    "inspection_date": "2026-11-16",
+    "property_type": "Mobile Home",
+    "street_address": "[masked]",
+    "city": "Gulfport",
+    "county": "Harrison County",
+    "state": "MS",
+    "form": {
+      "damage_type": "Minor Damage",
+      "occupancy_status": "Relocated - shelter",
+      "description": "Strong wind pulled the screen off the back porch, and the skirting around the bottom of the home is loose. Nothing inside looks wet. It just needs a bit of fixing up.",
+      "estimated_loss": 2400
+    },
+    "photo": {
+      "reference": "FPN-0195",
+      "notes": "Photos show lattice skirting panels pulled loose along the north side and one window screen missing. Frame and windows otherwise intact, with no water inside."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0039"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Minor Cosmetic"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0097",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-11",
+    "inspection_date": "2026-11-16",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Mobile",
+    "county": "Mobile County",
+    "state": "AL",
+    "form": {
+      "damage_type": "Wind Damage",
+      "occupancy_status": "Staying in home",
+      "description": "Wind lifted two sheets of shingles on the roof, and the rain got into the upstairs hall. The ceiling is stained now, and we have had a tarp put on the roof.",
+      "estimated_loss": 38100
+    },
+    "photo": {
+      "reference": "FPN-0165",
+      "notes": "Photos show a water stain on the hall ceiling and a tarp secured over the roof where two sheets of shingles lifted. Interior otherwise dry, power on."
+    },
+    "flags": [],
+    "reference_only": {
+      "handler_queue": "Routine Repair"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0098",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-12",
+    "inspection_date": "2026-11-15",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Waveland",
+    "county": "Hancock County",
+    "state": "MS",
+    "form": {
+      "damage_type": "Flood / Water Intrusion",
+      "occupancy_status": "Relocated - with family",
+      "description": "Flood water came up over the living room floor, and the floorboards have lifted. We are staying with family for now. Please send someone out as soon as possible.",
+      "estimated_loss": 112400
+    },
+    "photo": {
+      "reference": "FPN-0141",
+      "notes": "Photos show a flood line on the walls, floors lifted in the living room, no power at the meter, and house unsafe to enter. Roof appears intact, but structure needs assessment."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0165"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Urgent Unlivable"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0099",
+    "policy_number": "[masked]",
+    "date_filed": "2026-10-30",
+    "inspection_date": "2026-11-03",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Lake Charles",
+    "county": "Calcasieu Parish",
+    "state": "LA",
+    "form": {
+      "damage_type": "Roof Damage",
+      "occupancy_status": "Relocated - hotel",
+      "description": "Shingles and some decking came off the front slope in the wind, and rain got in through the roof. We are staying at a hotel for now until it's fixed.",
+      "estimated_loss": 68000
+    },
+    "photo": {
+      "reference": "FPN-0073",
+      "notes": "Photos show a blue tarp over the front slope with decking exposed in two spots. Attic and interior ceilings are dry and no water staining is visible."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0113"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Major Structural"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0100",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-02",
+    "inspection_date": "2026-11-05",
+    "property_type": "Townhouse",
+    "street_address": "[masked]",
+    "city": "Biloxi",
+    "county": "Harrison County",
+    "state": "MS",
+    "form": {
+      "damage_type": "Fence / Siding Damage",
+      "occupancy_status": "Staying in home",
+      "description": "Several vinyl siding panels came loose on the back wall and one is hanging off. The rest of the house is fine and we are still living in it.",
+      "estimated_loss": 3400
+    },
+    "photo": {
+      "reference": "FPN-0011",
+      "notes": "Photos show vinyl siding torn from the rear wall over roughly 15 feet, with no damage to sheathing or interior walls. House intact."
+    },
+    "flags": [],
+    "reference_only": {
+      "handler_queue": "Minor Cosmetic"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0101",
+    "policy_number": "[masked]",
+    "date_filed": "2026-10-29",
+    "inspection_date": "2026-11-02",
+    "property_type": "Mobile Home",
+    "street_address": "[masked]",
+    "city": "Port Arthur",
+    "county": "Jefferson County",
+    "state": "TX",
+    "form": {
+      "damage_type": "Wind Damage",
+      "occupancy_status": "Relocated - with family",
+      "description": "The roof skin peeled back off the trailer in the wind and water got into the living room. We moved in with my sister in Beaumont after the storm.",
+      "estimated_loss": 97000
+    },
+    "photo": {
+      "reference": "FPN-0158",
+      "notes": "Photos show the mobile home shifted off its piers, skirting torn away and roof panels missing over the living area. Not safe to occupy."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0020",
+          "LM-GC-0078",
+          "LM-GC-0148",
+          "LM-GC-0166"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Urgent Unlivable"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0102",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-01",
+    "inspection_date": "2026-11-07",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Houma",
+    "county": "Terrebonne Parish",
+    "state": "LA",
+    "form": {
+      "damage_type": "Minor Damage",
+      "occupancy_status": "Staying in home",
+      "description": "Only some shingles missing and a little water came in. It's minor, nothing major, so we are staying put and waiting on the adjuster.",
+      "estimated_loss": 112000
+    },
+    "photo": {
+      "reference": "FPN-0096",
+      "notes": "Photos show the kitchen roof section gone with sky visible through the rafters and ceilings collapsed in the kitchen and hallway. Not safe to occupy."
+    },
+    "flags": [],
+    "reference_only": {
+      "handler_queue": "Urgent Unlivable"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0103",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-05",
+    "inspection_date": "2026-11-09",
+    "property_type": "Condo Unit",
+    "street_address": "[masked]",
+    "city": "Panama City",
+    "county": "Bay County",
+    "state": "FL",
+    "form": {
+      "damage_type": "Wind Damage",
+      "occupancy_status": "Unoccupied",
+      "description": "Wind blew out the balcony screens and the slider door glass is cracked. The unit has been empty since the storm and the owner is out of state.",
+      "estimated_loss": 8700
+    },
+    "photo": {
+      "reference": "FPN-0182",
+      "notes": "Photos show balcony screens missing, slider glass broken and water across the living room floor. Water stopped at the threshold and the rest of the unit is dry."
+    },
+    "flags": [],
+    "reference_only": {
+      "handler_queue": "Routine Repair"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0104",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-02",
+    "inspection_date": "2026-11-06",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Pascagoula",
+    "county": "Jackson County",
+    "state": "MS",
+    "form": {
+      "damage_type": "Structural Damage",
+      "occupancy_status": "Relocated - with family",
+      "description": "The front gable end wall came down in the wind and there is a large opening at the top of the house. The rest of the house seems okay.",
+      "estimated_loss": 76000
+    },
+    "photo": {
+      "reference": "FPN-0121",
+      "notes": "Photos show the gable end wall collapsed with framing exposed at the upper front. Rest of the house is dry and the roof is intact over the main rooms."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0068"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Major Structural"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0105",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-03",
+    "inspection_date": "2026-11-08",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Galveston",
+    "county": "Galveston County",
+    "state": "TX",
+    "form": {
+      "damage_type": "Tree Impact",
+      "occupancy_status": "Staying in home",
+      "description": "A big live oak limb came down on the garage and went through the roof. There is a hole there, but the house itself is fine and we are still in it.",
+      "estimated_loss": 31000
+    },
+    "photo": {
+      "reference": "FPN-0199",
+      "notes": "Photos show the oak limb through the garage roof with a tarp over the opening. Main dwelling roof is sound and interior is dry; limb removal still pending."
+    },
+    "flags": [],
+    "reference_only": {
+      "handler_queue": "Routine Repair"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0106",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-06",
+    "inspection_date": "2026-11-10",
+    "property_type": "Townhouse",
+    "street_address": "[masked]",
+    "city": "Ocean Springs",
+    "county": "Jackson County",
+    "state": "MS",
+    "form": {
+      "damage_type": "Minor Damage",
+      "occupancy_status": "Staying in home",
+      "description": "One gutter pulled loose on the side and a couple of window screens got torn. Nothing else, we are fine and staying here.",
+      "estimated_loss": 2100
+    },
+    "photo": {
+      "reference": "FPN-0030",
+      "notes": "Photos confirm the gutter is detached on the north side and two window screens are torn. No roof or interior damage is visible and the house is intact."
+    },
+    "flags": [],
+    "reference_only": {
+      "handler_queue": "Minor Cosmetic"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0107",
+    "policy_number": "[masked]",
+    "date_filed": "2026-10-28",
+    "inspection_date": "2026-10-31",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Waveland",
+    "county": "Hancock County",
+    "state": "MS",
+    "form": {
+      "damage_type": "Flood / Water Intrusion",
+      "occupancy_status": "Relocated - shelter",
+      "description": "Surge came in and filled the first floor, and the water has not drained. We have been staying with family since the storm.",
+      "estimated_loss": 165000
+    },
+    "photo": {
+      "reference": "FPN-0003",
+      "notes": "Photos show gutted interior walls to about four feet, standing water on the ground floor and warped subfloor. Not safe to occupy."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0121"
+        ]
+      },
+      {
+        "type": "occupancy_does_not_match_description"
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Urgent Unlivable"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0108",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-08",
+    "inspection_date": "2026-11-12",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Beaumont",
+    "county": "Jefferson County",
+    "state": "TX",
+    "form": {
+      "damage_type": "Interior Water Damage",
+      "occupancy_status": "Staying in home",
+      "description": "Water came through the attic and stained the bedroom ceiling. The roof was patched last week, so we are staying put.",
+      "estimated_loss": 16400
+    },
+    "photo": {
+      "reference": "FPN-0115",
+      "notes": "Photos show water staining to the bedroom ceiling drywall and damp attic insulation; roof patched with tarp, no structural loss, power on."
+    },
+    "flags": [],
+    "reference_only": {
+      "handler_queue": "Routine Repair"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0109",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-04",
+    "inspection_date": "2026-11-09",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Metairie",
+    "county": "Jefferson Parish",
+    "state": "LA",
+    "form": {
+      "damage_type": "Roof Damage",
+      "occupancy_status": "Staying in home",
+      "description": "Shingles came off one slope of the roof and there is a damp patch in the hallway ceiling. Nothing major.",
+      "estimated_loss": 29500
+    },
+    "photo": {
+      "reference": "FPN-0176",
+      "notes": "Photos show missing shingles on the east slope and water staining on the hall ceiling. Decking intact, no structural loss noted, home livable."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0129"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Routine Repair"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0110",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-10",
+    "inspection_date": "2026-11-14",
+    "property_type": "Townhouse",
+    "street_address": "[masked]",
+    "city": "Daphne",
+    "county": "Baldwin County",
+    "state": "AL",
+    "form": {
+      "damage_type": "Fence / Siding Damage",
+      "occupancy_status": "Staying in home",
+      "description": "Privacy fence section is lying flat in the backyard and one shutter is gone off the front window. Not urgent.",
+      "estimated_loss": 2650
+    },
+    "photo": {
+      "reference": "FPN-0144",
+      "notes": "Photos confirm about 12 ft of privacy fence down on the north side and one front shutter detached. Siding intact, house secure and occupied."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0013",
+          "LM-GC-0054",
+          "LM-GC-0085",
+          "LM-GC-0114",
+          "LM-GC-0173"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Minor Cosmetic"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0111",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-05",
+    "inspection_date": "2026-11-10",
+    "property_type": "Duplex",
+    "street_address": "[masked]",
+    "city": "Texas City",
+    "county": "Galveston County",
+    "state": "TX",
+    "form": {
+      "damage_type": "Wind Damage",
+      "occupancy_status": "Unoccupied",
+      "description": "Wind tore off a section of soffit and debris broke one window. Rain got into the east unit through the opening.",
+      "estimated_loss": 13200
+    },
+    "photo": {
+      "reference": "FPN-0101",
+      "notes": "Photos show soffit torn away at the east corner, one window broken and water staining in the east unit ceiling. West unit unaffected."
+    },
+    "flags": [],
+    "reference_only": {
+      "handler_queue": "Routine Repair"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0112",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-11",
+    "inspection_date": "2026-11-15",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Sulphur",
+    "county": "Calcasieu Parish",
+    "state": "LA",
+    "form": {
+      "damage_type": "Fence / Siding Damage",
+      "occupancy_status": "Staying in home",
+      "description": "Fence is down and siding is torn off, and the workshop roof is gone too. Please assess everything before we move.",
+      "estimated_loss": 44000
+    },
+    "photo": {
+      "reference": "FPN-0082",
+      "notes": "Photos show fence panels down along the rear property line and siding loose on the south wall; detached workshop roof partly lifted. Main house intact."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0142"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Minor Cosmetic"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0113",
+    "policy_number": "[masked]",
+    "date_filed": "2026-10-31",
+    "inspection_date": "2026-11-04",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Lake Charles",
+    "county": "Calcasieu Parish",
+    "state": "LA",
+    "form": {
+      "damage_type": "Roof Damage",
+      "occupancy_status": "Relocated - hotel",
+      "description": "Back part of the roof is gone, we can see right into the attic and the upstairs rooms got soaked. We are staying with my sister in a hotel for now and need help getting back in.",
+      "estimated_loss": 118000
+    },
+    "photo": {
+      "reference": "FPN-0073",
+      "notes": "Photos show rear roof structure stripped to trusses over two upstairs bedrooms, ceiling and insulation gone, water damage through the full second floor. Home not habitable."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0099"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Major Structural"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0114",
+    "policy_number": "[masked]",
+    "date_filed": "2026-10-29",
+    "inspection_date": "2026-11-02",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Ocean Springs",
+    "county": "Jackson County",
+    "state": "MS",
+    "form": {
+      "damage_type": "Fence / Siding Damage",
+      "occupancy_status": "Staying in home",
+      "description": "Three sections of the back fence came down in the wind and the siding on one gable peeled off. Otherwise the house looks fine and we are still living here.",
+      "estimated_loss": 3800
+    },
+    "photo": {
+      "reference": "FPN-0144",
+      "notes": "Photos show three fence sections down along the rear property line and vinyl siding pulled loose on the east gable only. Roof and interior intact, house occupied."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0013",
+          "LM-GC-0054",
+          "LM-GC-0085",
+          "LM-GC-0110",
+          "LM-GC-0173"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Minor Cosmetic"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0115",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-03",
+    "inspection_date": "2026-11-07",
+    "property_type": "Townhouse",
+    "street_address": "[masked]",
+    "city": "Galveston",
+    "county": "Galveston County",
+    "state": "TX",
+    "form": {
+      "damage_type": "Interior Water Damage",
+      "occupancy_status": "Relocated - with family",
+      "description": "Water stains came through the ceiling in two rooms and the hallway floor has started to buckle. The roof has a blue tarp on it now and the power is back on.",
+      "estimated_loss": 28500
+    },
+    "photo": {
+      "reference": "FPN-0061",
+      "notes": "Photos show ceiling staining in two rooms, flooring buckled in the front hallway, roof tarped over a small section. Interior moisture contained, utilities on, safe to occupy."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0059",
+          "LM-GC-0145"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Routine Repair"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0116",
+    "policy_number": "[masked]",
+    "date_filed": "2026-10-28",
+    "inspection_date": "2026-10-30",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Waveland",
+    "county": "Hancock County",
+    "state": "MS",
+    "form": {
+      "damage_type": "Flood / Water Intrusion",
+      "occupancy_status": "Relocated - shelter",
+      "description": "The surge came up through the ground floor and everything down there is ruined. No power and no running water since the storm, and I don't think anyone should be in it.",
+      "estimated_loss": 236000
+    },
+    "photo": {
+      "reference": "FPN-0007",
+      "notes": "Photos show ground floor gutted to studs, wet drywall and flooring removed, standing water marks at roughly four feet. Structure unsafe to occupy, no power or water service."
+    },
+    "flags": [],
+    "reference_only": {
+      "handler_queue": "Urgent Unlivable"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0117",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-05",
+    "inspection_date": "2026-11-09",
+    "property_type": "Duplex",
+    "street_address": "[masked]",
+    "city": "Mobile",
+    "county": "Mobile County",
+    "state": "AL",
+    "form": {
+      "damage_type": "Wind Damage",
+      "occupancy_status": "Staying in home",
+      "description": "Shingles came off the roof on both sides of the duplex and the soffit is torn up along the back. Inside seems dry and everything still has power.",
+      "estimated_loss": 14200
+    },
+    "photo": {
+      "reference": "FPN-0188",
+      "notes": "Photos show shingle loss across both units with exposed underlayment in patches, soffit panels torn at rear. Interiors dry, electrical service on, both units occupied."
+    },
+    "flags": [],
+    "reference_only": {
+      "handler_queue": "Routine Repair"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0118",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-02",
+    "inspection_date": "2026-11-06",
+    "property_type": "Condo Unit",
+    "street_address": "[masked]",
+    "city": "Panama City",
+    "county": "Bay County",
+    "state": "FL",
+    "form": {
+      "damage_type": "Other",
+      "occupancy_status": "Unoccupied",
+      "description": "Wind blew both sliding glass doors in on the unit facing the water and there is standing water across the floor. The rest of the building looks solid to me.",
+      "estimated_loss": 11500
+    },
+    "photo": {
+      "reference": "FPN-0035",
+      "notes": "Photos show sliding door frames breached on the seaward unit, water across the floor of one unit to about the baseboards. Building structure appears sound, unit unoccupied."
+    },
+    "flags": [],
+    "reference_only": {
+      "handler_queue": "Routine Repair"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0119",
+    "policy_number": "[masked]",
+    "date_filed": "2026-10-30",
+    "inspection_date": "2026-11-03",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Houma",
+    "county": "Terrebonne Parish",
+    "state": "LA",
+    "form": {
+      "damage_type": "Tree Impact",
+      "occupancy_status": "Relocated - with family",
+      "description": "A big oak came down right through the roof over two bedrooms and the rafters are broken. The rest of the house is still livable, we just need the roof and bedrooms fixed.",
+      "estimated_loss": 72000
+    },
+    "photo": {
+      "reference": "FPN-0112",
+      "notes": "Photos show oak limb penetrating roof decking over two bedrooms, rafters broken and ceiling collapsed in those rooms. Remainder of house intact and habitable, tarp applied."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0008",
+          "LM-GC-0031",
+          "LM-GC-0157"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Major Structural"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0120",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-07",
+    "inspection_date": "2026-11-11",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Marrero",
+    "county": "Jefferson Parish",
+    "state": "LA",
+    "form": {
+      "damage_type": "Minor Damage",
+      "occupancy_status": "Staying in home",
+      "description": "The wind pulled the gutters down along the front of the house and tore the screen on the porch enclosure. Just cosmetic stuff I think, nothing inside got wet.",
+      "estimated_loss": 2100
+    },
+    "photo": {
+      "reference": "FPN-0090",
+      "notes": "Photos show front gutter run pulled away from fascia and porch screen panels torn on the east side. No interior water or roof damage visible, house occupied."
+    },
+    "flags": [],
+    "reference_only": {
+      "handler_queue": "Minor Cosmetic"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0121",
+    "policy_number": "[masked]",
+    "date_filed": "2026-10-29",
+    "inspection_date": "2026-10-31",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Cameron",
+    "county": "Cameron Parish",
+    "state": "LA",
+    "form": {
+      "damage_type": "Structural Damage",
+      "occupancy_status": "Relocated - shelter",
+      "description": "Exterior wall collapsed onto the porch and the roof is sagging badly over the front rooms. We are at the parish shelter and cannot go back inside.",
+      "estimated_loss": 184000
+    },
+    "photo": {
+      "reference": "FPN-0003",
+      "notes": "Photos show exterior wall collapsed, roof sagging in center of structure, adjuster did not enter. Structure not safe to occupy; referred for emergency shelter."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0107"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Urgent Unlivable"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0122",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-08",
+    "inspection_date": "2026-11-12",
+    "property_type": "Mobile Home",
+    "street_address": "[masked]",
+    "city": "Port Arthur",
+    "county": "Jefferson County",
+    "state": "TX",
+    "form": {
+      "damage_type": "Flood / Water Intrusion",
+      "occupancy_status": "Relocated - hotel",
+      "description": "Water came up to the windows in the trailer and has not drained. The floor is soft in the kitchen and there is a bad smell that will not go away.",
+      "estimated_loss": 104000
+    },
+    "photo": {
+      "reference": "FPN-0054",
+      "notes": "Photos show floodwater line at about four feet on interior walls, soaked flooring, visible mold at wall base. Power and water not restored; unit uninhabitable."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0050",
+          "LM-GC-0140"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Urgent Unlivable"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0123",
+    "policy_number": "[masked]",
+    "date_filed": "2026-10-31",
+    "inspection_date": "2026-11-04",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Biloxi",
+    "county": "Harrison County",
+    "state": "MS",
+    "form": {
+      "damage_type": "Wind Damage",
+      "occupancy_status": "Staying in home",
+      "description": "Wind tore through the yard like a freight train. Fence is flat, gutters are hanging and the whole side of the house looks wrecked.",
+      "estimated_loss": 5200
+    },
+    "photo": {
+      "reference": "FPN-0167",
+      "notes": "Photos show approximately 20 ft of privacy fence down and gutter bent on east side. House intact, roof and walls undamaged, safe to occupy."
+    },
+    "flags": [],
+    "reference_only": {
+      "handler_queue": "Minor Cosmetic"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0124",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-06",
+    "inspection_date": "2026-11-10",
+    "property_type": "Townhouse",
+    "street_address": "[masked]",
+    "city": "New Orleans",
+    "county": "Orleans Parish",
+    "state": "LA",
+    "form": {
+      "damage_type": "Interior Water Damage",
+      "occupancy_status": "Staying in home",
+      "description": "Water came through the ceiling in the back bedroom and part of the ceiling fell in. The other rooms are dry and everything else still works.",
+      "estimated_loss": 19800
+    },
+    "photo": {
+      "reference": "FPN-0098",
+      "notes": "Photos show ceiling collapse in rear bedroom from roof leak, drywall debris on floor. Remaining rooms dry; power on, no structural concern noted."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0152"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Routine Repair"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0125",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-09",
+    "inspection_date": "2026-11-13",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Golden Meadow",
+    "county": "Lafourche Parish",
+    "state": "LA",
+    "form": {
+      "damage_type": "Roof Damage",
+      "occupancy_status": "Relocated - with family",
+      "description": "Roof decking is gone over the back half of the house and you can see sky from the upstairs hall. The gable wall has a crack running top to bottom.",
+      "estimated_loss": 133000
+    },
+    "photo": {
+      "reference": "FPN-0045",
+      "notes": "Photos show roof decking missing over rear half, sky visible from inside, gable wall cracked. Front rooms dry; not safe to occupy until roof is closed."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0079"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Major Structural"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0126",
+    "policy_number": "[masked]",
+    "date_filed": "2026-10-28",
+    "inspection_date": "2026-10-30",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Mobile",
+    "county": "Mobile County",
+    "state": "AL",
+    "form": {
+      "damage_type": "Tree Impact",
+      "occupancy_status": "Staying in home",
+      "description": "A big pine came down across the back of the house and crushed the workshop and one corner of the roof. The shed is gone too.",
+      "estimated_loss": 91000
+    },
+    "photo": {
+      "reference": "FPN-0015",
+      "notes": "Photos show pine trunk across detached workshop, workshop collapsed, roof corner over main house punctured by limbs. Main dwelling standing; tarp needed on roof."
+    },
+    "flags": [
+      {
+        "type": "repeated_policy_number",
+        "other_claims": [
+          "LM-GC-0136"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Major Structural"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0127",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-11",
+    "inspection_date": "2026-11-15",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Pensacola",
+    "county": "Escambia County",
+    "state": "FL",
+    "form": {
+      "damage_type": "Minor Damage",
+      "occupancy_status": "Staying in home",
+      "description": "A few shingles blew up along the edge of the roof and the screen door was torn off its hinges. Nothing inside got wet that I can see.",
+      "estimated_loss": 1800
+    },
+    "photo": {
+      "reference": "FPN-0152",
+      "notes": "Photos show several lifted shingles at roof edge and screen door off hinges. No interior water damage visible; house habitable and power on."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0080",
+          "LM-GC-0171"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Minor Cosmetic"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0128",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-02",
+    "inspection_date": "2026-11-06",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Gulfport",
+    "county": "Harrison County",
+    "state": "MS",
+    "form": {
+      "damage_type": "Flood / Water Intrusion",
+      "occupancy_status": "Staying in home",
+      "description": "Water came up through the whole first floor and has not gone down. We are still in the house but the power was cut off by the utility.",
+      "estimated_loss": 87000
+    },
+    "photo": {
+      "reference": "FPN-0029",
+      "notes": "Photos show standing water across all rooms of the ground floor, a water line on the drywall near knee height, and the electrical panel shut off. Not safe to occupy."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0022",
+          "LM-GC-0071"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Urgent Unlivable"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0129",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-05",
+    "inspection_date": "2026-11-09",
+    "property_type": "Duplex",
+    "street_address": "[masked]",
+    "city": "Lake Charles",
+    "county": "Calcasieu Parish",
+    "state": "LA",
+    "form": {
+      "damage_type": "Fence / Siding Damage",
+      "occupancy_status": "Staying in home",
+      "description": "Siding panels came off the north wall of the duplex and the carport frame is bent. Inside looks fine, so it is mostly cosmetic.",
+      "estimated_loss": 4400
+    },
+    "photo": {
+      "reference": "FPN-0176",
+      "notes": "Photos show north wall siding panels stripped away and carport frame bent. Interior walls and ceilings intact, house occupied with no water intrusion."
+    },
+    "flags": [
+      {
+        "type": "repeated_policy_number",
+        "other_claims": [
+          "LM-GC-0137"
+        ]
+      },
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0109"
+        ]
+      },
+      {
+        "type": "city_spelling_changed"
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Minor Cosmetic"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0130",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-10",
+    "inspection_date": "2026-11-14",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Pascagoula",
+    "county": "Jackson County",
+    "state": "MS",
+    "form": {
+      "damage_type": "Structural Damage",
+      "occupancy_status": "Relocated - hotel",
+      "description": "The back wall of the house pulled away from the foundation and part of the roof blew off. We moved into a hotel and the adjuster said it is braced now.",
+      "estimated_loss": 149000
+    },
+    "photo": {
+      "reference": "FPN-0068",
+      "notes": "Photos show rear wall separated at the sill plate, roof partly open over two back bedrooms, temporary bracing on the rear wall. Not safe to re-enter without shoring."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0038"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Major Structural"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0131",
+    "policy_number": "[masked]",
+    "date_filed": "2026-10-30",
+    "inspection_date": "2026-11-02",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Metairie",
+    "county": "Jefferson Parish",
+    "state": "LA",
+    "form": {
+      "damage_type": "Roof Damage",
+      "occupancy_status": "Staying in home",
+      "description": "Shingles are off one slope of the roof and there is a stain on the ceiling in the front bedroom. A tarp is on it now and the lights still work.",
+      "estimated_loss": 24000
+    },
+    "photo": {
+      "reference": "FPN-0105",
+      "notes": "Photos show shingles missing from one roof slope, a single water stain on the bedroom ceiling, and a tarp secured over the damaged area. Power on, home livable."
+    },
+    "flags": [
+      {
+        "type": "repeated_policy_number",
+        "other_claims": [
+          "LM-GC-0138"
+        ]
+      },
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0023"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Routine Repair"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0132",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-03",
+    "inspection_date": "2026-11-07",
+    "property_type": "Mobile Home",
+    "street_address": "[masked]",
+    "city": "Chauvin",
+    "county": "Terrebonne Parish",
+    "state": "LA",
+    "form": {
+      "damage_type": "Minor Damage",
+      "occupancy_status": "Staying in home",
+      "description": "Part of the roof on the trailer peeled off and rain got in. It is a little wet, nothing major. We are still staying in it.",
+      "estimated_loss": 78000
+    },
+    "photo": {
+      "reference": "FPN-0137",
+      "notes": "Photos show roof skin peeled back along the full length of the trailer, open to rain in the living room and bedroom, with the interior ceiling collapsed in one section. Not habitable."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0001",
+          "LM-GC-0006"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Urgent Unlivable"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0133",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-01",
+    "inspection_date": "2026-11-05",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Beaumont",
+    "county": "Jefferson County",
+    "state": "TX",
+    "form": {
+      "damage_type": "Interior Water Damage",
+      "occupancy_status": "Relocated - hotel",
+      "description": "Water came through the ceilings in three rooms after the roof opened up over the hallway. We are at a hotel for now and want to know when we can return.",
+      "estimated_loss": 57000
+    },
+    "photo": {
+      "reference": "FPN-0023",
+      "notes": "Photos show ceiling drywall down in three rooms, roof opening over the hallway with visible sky, and wet insulation hanging. Framing appears sound, no sagging walls."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0009",
+          "LM-GC-0035"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Major Structural"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0134",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-10",
+    "inspection_date": "2026-11-14",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Foley",
+    "county": "Baldwin County",
+    "state": "AL",
+    "form": {
+      "damage_type": "Other",
+      "occupancy_status": "Staying in home",
+      "description": "The garage door blew inward during the storm and water got in the garage. The house itself does not seem to have any damage.",
+      "estimated_loss": 6900
+    },
+    "photo": {
+      "reference": "FPN-0193",
+      "notes": "Photos show garage door panels pushed inward with water pooled on the garage floor, no water visible inside the main dwelling. Roof and exterior walls appear undamaged."
+    },
+    "flags": [
+      {
+        "type": "repeated_policy_number",
+        "other_claims": [
+          "LM-GC-0139"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Routine Repair"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0135",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-05",
+    "inspection_date": "2026-11-09",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Houma",
+    "county": "Terrebonne Parish",
+    "state": "LA",
+    "form": {
+      "damage_type": "Roof Damage",
+      "occupancy_status": "Relocated - hotel",
+      "description": "Half the roof is gone over the back bedrooms. Water is coming through into the house, so we have had to leave for the hotel until it is fixed.",
+      "estimated_loss": 142000
+    },
+    "photo": {
+      "reference": "FPN-0128",
+      "notes": "Photos show roof decking gone over the back half of the house, exposed rafters and the bedroom ceiling collapsed in two places. Not safe to occupy."
+    },
+    "flags": [],
+    "reference_only": {
+      "handler_queue": "Major Structural"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0136",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-01",
+    "inspection_date": "2026-11-05",
+    "property_type": "Duplex",
+    "street_address": "[masked]",
+    "city": "Gretna",
+    "county": "Jefferson Parish",
+    "state": "LA",
+    "form": {
+      "damage_type": "Wind Damage",
+      "occupancy_status": "Relocated - with family",
+      "description": "Wind took out the gable end on the left unit and the wall is open to the weather. The tenant family is staying with relatives until repairs start.",
+      "estimated_loss": 57000
+    },
+    "photo": {
+      "reference": "FPN-0163",
+      "notes": "Photos show gable end blown out on one unit, open wall exposed to rain and sheathing torn away. Temporary bracing needed before anyone returns."
+    },
+    "flags": [
+      {
+        "type": "repeated_policy_number",
+        "other_claims": [
+          "LM-GC-0126"
+        ]
+      },
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0086",
+          "LM-GC-0169"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Major Structural"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0137",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-13",
+    "inspection_date": "2026-11-16",
+    "property_type": "Condo Unit",
+    "street_address": "[masked]",
+    "city": "Thibodaux",
+    "county": "Lafourche Parish",
+    "state": "LA",
+    "form": {
+      "damage_type": "Minor Damage",
+      "occupancy_status": "Staying in home",
+      "description": "Some screens tore off the porch and one gutter came loose on the side. Not much to it, we are still living here.",
+      "estimated_loss": 1800
+    },
+    "photo": {
+      "reference": "FPN-0184",
+      "notes": "Photos confirm torn screens on the screen porch and a loose gutter run on the side. No interior or roof damage visible in the images."
+    },
+    "flags": [
+      {
+        "type": "repeated_policy_number",
+        "other_claims": [
+          "LM-GC-0129"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Minor Cosmetic"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0138",
+    "policy_number": "[masked]",
+    "date_filed": "2026-10-31",
+    "inspection_date": "2026-11-04",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Gulfport",
+    "county": "Harrison County",
+    "state": "MS",
+    "form": {
+      "damage_type": "Roof Damage",
+      "occupancy_status": "Staying in home",
+      "description": "Shingles came off the back slope of the roof in the storm. We got a tarp on it the next day and we are still sleeping in the house.",
+      "estimated_loss": 44000
+    },
+    "photo": {
+      "reference": "FPN-0198",
+      "notes": "Photos show shingles stripped from the rear slope, roof decking intact underneath and the tarp holding. Interior dry in the photographed rooms."
+    },
+    "flags": [
+      {
+        "type": "repeated_policy_number",
+        "other_claims": [
+          "LM-GC-0131"
+        ]
+      },
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0073",
+          "LM-GC-0159"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Routine Repair"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0139",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-03",
+    "inspection_date": "2026-11-06",
+    "property_type": "Mobile Home",
+    "street_address": "[masked]",
+    "city": "Larose",
+    "county": "Lafourche Parish",
+    "state": "LA",
+    "form": {
+      "damage_type": "Wind Damage",
+      "occupancy_status": "Relocated - shelter",
+      "description": "The roof peeled back over the bedrooms and it is open to the sky. Rain came in all night and we moved to the shelter at the parish gym.",
+      "estimated_loss": 104000
+    },
+    "photo": {
+      "reference": "FPN-0026",
+      "notes": "Photos show roof panels peeled back over two bedrooms, sky visible through the framing and standing rainwater on the floor inside. Unsafe to occupy."
+    },
+    "flags": [
+      {
+        "type": "repeated_policy_number",
+        "other_claims": [
+          "LM-GC-0134"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Urgent Unlivable"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0140",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-02",
+    "inspection_date": "2026-11-06",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Fairhope",
+    "county": "Baldwin County",
+    "state": "AL",
+    "form": {
+      "damage_type": "Roof Damage",
+      "occupancy_status": "Staying in home",
+      "description": "Ridge cap and vents were lost in the wind, and the barn out back is flat on the ground. We are still living in the main house for now.",
+      "estimated_loss": 168000
+    },
+    "photo": {
+      "reference": "FPN-0054",
+      "notes": "Photos show ridge cap and roof vents missing on the main house and the detached barn collapsed into the yard. Main house intact with no open roof."
+    },
+    "flags": [
+      {
+        "type": "repeated_policy_number",
+        "other_claims": [
+          "LM-GC-0147"
+        ]
+      },
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0050",
+          "LM-GC-0122"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Routine Repair"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0141",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-14",
+    "inspection_date": "2026-11-16",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Houma",
+    "county": "Terrebonne Parish",
+    "state": "LA",
+    "form": {
+      "damage_type": "Minor Damage",
+      "occupancy_status": "Staying in home",
+      "description": "A few shingles came off near the edge and the shed door got torn off its hinges. Nothing that stops us living here.",
+      "estimated_loss": 5400
+    },
+    "photo": {
+      "reference": "FPN-0075",
+      "notes": "Photos show cosmetic damage only: a few missing shingles at the eave and the shed door hanging. Roof and interior appear intact."
+    },
+    "flags": [
+      {
+        "type": "repeated_policy_number",
+        "other_claims": [
+          "LM-GC-0150"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Minor Cosmetic"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0142",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-01",
+    "inspection_date": "2026-11-05",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Golden Meadow",
+    "county": "Lafourche Parish",
+    "state": "LA",
+    "form": {
+      "damage_type": "Structural Damage",
+      "occupancy_status": "Staying in home",
+      "description": "The back wall of the house is leaning after the wind and I am worried it will come down. We are staying in the house with the support poles up.",
+      "estimated_loss": 88000
+    },
+    "photo": {
+      "reference": "FPN-0082",
+      "notes": "Photos show rear wall leaning outward, cracked slab edge at the base and temporary bracing installed on the wall. Structure unsafe to enter."
+    },
+    "flags": [
+      {
+        "type": "repeated_policy_number",
+        "other_claims": [
+          "LM-GC-0151"
+        ]
+      },
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0112"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Major Structural"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0143",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-06",
+    "inspection_date": "2026-11-09",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Pensacola",
+    "county": "Escambia County",
+    "state": "FL",
+    "form": {
+      "damage_type": "Interior Water Damage",
+      "occupancy_status": "Staying in home",
+      "description": "Rain came in through the attic vent during the storm and is dripping into the upstairs ceiling. Brown stains are spreading and the back room floor is lifting.",
+      "estimated_loss": 27500
+    },
+    "photo": {
+      "reference": "FPN-0089",
+      "notes": "Photos show water staining across the upstairs ceiling and buckled flooring in the back bedroom; attic vent flashing damaged. Power on, home occupied."
+    },
+    "flags": [
+      {
+        "type": "repeated_policy_number",
+        "other_claims": [
+          "LM-GC-0152"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Routine Repair"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0144",
+    "policy_number": "[masked]",
+    "date_filed": "2026-10-28",
+    "inspection_date": "2026-10-31",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Houma",
+    "county": "Terrebonne Parish",
+    "state": "LA",
+    "form": {
+      "damage_type": "Roof Damage",
+      "occupancy_status": "Staying in home",
+      "description": "Roof is leaking over the back bedroom and some shingles blew off the north side. We are still living in the house but water is getting in when it rains.",
+      "estimated_loss": 58400
+    },
+    "photo": {
+      "reference": "FPN-0143",
+      "notes": "Photos show partial roof loss over the rear half of the house with decking exposed and a section of exterior wall sheathing torn away. Interior rooms dry and house livable."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0056"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Major Structural"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0145",
+    "policy_number": "[masked]",
+    "date_filed": "2026-10-28",
+    "inspection_date": "2026-10-30",
+    "property_type": "Mobile Home",
+    "street_address": "[masked]",
+    "city": "Lake Charles",
+    "county": "Calcasieu Parish",
+    "state": "LA",
+    "form": {
+      "damage_type": "Wind Damage",
+      "occupancy_status": "Relocated - shelter",
+      "description": "The trailer was picked up and pushed off its blocks by the wind and is lying on its side in the yard. We have nowhere to go and are staying at the shelter on Broad St.",
+      "estimated_loss": 213000
+    },
+    "photo": {
+      "reference": "FPN-0061",
+      "notes": "Photos show mobile home frame displaced off foundation roof panels peeled back and walls split at the seams. Structure unsafe to enter and not safe to occupy."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0059",
+          "LM-GC-0115"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Urgent Unlivable"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0146",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-02",
+    "inspection_date": "2026-11-05",
+    "property_type": "Condo Unit",
+    "street_address": "[masked]",
+    "city": "Metairie",
+    "county": "Jefferson Parish",
+    "state": "LA",
+    "form": {
+      "damage_type": "Interior Water Damage",
+      "occupancy_status": "Staying in home",
+      "description": "Small leak came through the ceiling in the upstairs unit after the rain and there is a stain in the living room. Otherwise the unit is fine and we are staying put.",
+      "estimated_loss": 14200
+    },
+    "photo": {
+      "reference": "FPN-0187",
+      "notes": "Photos show contained water stain on living room ceiling and damp carpet in one bedroom. Leak appears to come from the unit above and is not spreading. Unit livable."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0032",
+          "LM-GC-0058"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Routine Repair"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0147",
+    "policy_number": "[masked]",
+    "date_filed": "2026-10-29",
+    "inspection_date": "2026-11-01",
+    "property_type": "Duplex",
+    "street_address": "[masked]",
+    "city": "Galveston",
+    "county": "Galveston County",
+    "state": "TX",
+    "form": {
+      "damage_type": "Flood / Water Intrusion",
+      "occupancy_status": "Relocated - hotel",
+      "description": "Water came up to the ceiling on the first floor and has not drained yet. The power is off and we cannot stay in the house so we are in a hotel for now.",
+      "estimated_loss": 96500
+    },
+    "photo": {
+      "reference": "FPN-0022",
+      "notes": "Photos show flooded first floor with waterline at ceiling height drywall saturated and electrical wiring exposed in the hallway. Unsafe to enter until power is shut off and area dried."
+    },
+    "flags": [
+      {
+        "type": "repeated_policy_number",
+        "other_claims": [
+          "LM-GC-0140"
+        ]
+      },
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0057"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Urgent Unlivable"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0148",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-04",
+    "inspection_date": "2026-11-09",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Biloxi",
+    "county": "Harrison County",
+    "state": "MS",
+    "form": {
+      "damage_type": "Minor Damage",
+      "occupancy_status": "Staying in home",
+      "description": "Just a little damage a few shingles and some wet spots on the ceiling. We are not worried and are staying in the house while it dries out.",
+      "estimated_loss": 4800
+    },
+    "photo": {
+      "reference": "FPN-0158",
+      "notes": "Photos show roof decking gone over two bedrooms with sky visible from inside and rafters exposed. Standing water on the floor below. Not safe to occupy."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0020",
+          "LM-GC-0078",
+          "LM-GC-0101",
+          "LM-GC-0166"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Urgent Unlivable"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0149",
+    "policy_number": "[masked]",
+    "date_filed": "2026-10-30",
+    "inspection_date": "2026-11-02",
+    "property_type": "Townhouse",
+    "street_address": "[masked]",
+    "city": "Pensacola",
+    "county": "Escambia County",
+    "state": "FL",
+    "form": {
+      "damage_type": "Tree Impact",
+      "occupancy_status": "Relocated - with family",
+      "description": "An oak came down across the back porch during the storm and crushed part of the porch roof. We are staying with my sister across town until the repairs are done.",
+      "estimated_loss": 22700
+    },
+    "photo": {
+      "reference": "FPN-0009",
+      "notes": "Photos show crushed back porch roof with fallen limb across railing and debris on patio. Main roof and interior of townhouse intact. Home livable."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0014"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Routine Repair"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0150",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-06",
+    "inspection_date": "2026-11-10",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Bay St. Louis",
+    "county": "Hancock County",
+    "state": "MS",
+    "form": {
+      "damage_type": "Fence / Siding Damage",
+      "occupancy_status": "Staying in home",
+      "description": "The house is destroyed and nothing is left standing on the east side. The whole place needs to be torn down and we do not know what to do next.",
+      "estimated_loss": 3100
+    },
+    "photo": {
+      "reference": "FPN-0177",
+      "notes": "Photos show roughly 20 ft of privacy fence down on the east side and gutter detached along the south eave. House intact with no roof or wall damage visible."
+    },
+    "flags": [
+      {
+        "type": "repeated_policy_number",
+        "other_claims": [
+          "LM-GC-0141"
+        ]
+      },
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0026",
+          "LM-GC-0047",
+          "LM-GC-0170"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Minor Cosmetic"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0151",
+    "policy_number": "[masked]",
+    "date_filed": "2026-10-28",
+    "inspection_date": "2026-10-31",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Lake Charles",
+    "county": "Calcasieu Parish",
+    "state": "LA",
+    "form": {
+      "damage_type": "Roof Damage",
+      "occupancy_status": "Staying in home",
+      "description": "Shingles came off and the attic is damp. We think there is a leak where the vent pipe is. We are still living in the house and it is manageable for now.",
+      "estimated_loss": 41200
+    },
+    "photo": {
+      "reference": "FPN-0034",
+      "notes": "Photos show a small patch of roof shingles missing near the vent stack with tarp applied. Attic sheathing damp but interior ceilings dry and home livable."
+    },
+    "flags": [
+      {
+        "type": "repeated_policy_number",
+        "other_claims": [
+          "LM-GC-0142"
+        ]
+      },
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0033"
+        ]
+      },
+      {
+        "type": "city_spelling_changed"
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Routine Repair"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0152",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-01",
+    "inspection_date": "2026-11-05",
+    "property_type": "Condo Unit",
+    "street_address": "[masked]",
+    "city": "New Orleans",
+    "county": "Orleans Parish",
+    "state": "LA",
+    "form": {
+      "damage_type": "Interior Water Damage",
+      "occupancy_status": "Relocated - hotel",
+      "description": "Water came through the ceiling in the upstairs bedroom after the storm and the carpet is soaked. We are staying at a hotel for now until someone can look at it.",
+      "estimated_loss": 8900
+    },
+    "photo": {
+      "reference": "FPN-0098",
+      "notes": "Photos show a ceiling stain over the living room and wet subfloor in one bedroom. Walls are dry, no roof exposure seen, and the rest of the unit looks sound."
+    },
+    "flags": [
+      {
+        "type": "repeated_policy_number",
+        "other_claims": [
+          "LM-GC-0143"
+        ]
+      },
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0124"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Routine Repair"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0153",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-03",
+    "inspection_date": "2026-11-07",
+    "property_type": "Duplex",
+    "street_address": "[masked]",
+    "city": "Pascagoula",
+    "county": "Jackson County",
+    "state": "MS",
+    "form": {
+      "damage_type": "Structural Damage",
+      "occupancy_status": "Staying in home",
+      "description": "Form says one side of the building collapsed during the storm. We are still living in the other unit, but the wall between us is open to the weather.",
+      "estimated_loss": 67300
+    },
+    "photo": {
+      "reference": "FPN-0166",
+      "notes": "Photos show exterior wall gone on the north unit, interior framing exposed and ceiling sagging. The south unit appears intact but its shared wall needs bracing."
+    },
+    "flags": [
+      {
+        "type": "repeated_policy_number",
+        "other_claims": [
+          "LM-GC-0165"
+        ]
+      },
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0015",
+          "LM-GC-0089"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Major Structural"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0154",
+    "policy_number": "[masked]",
+    "date_filed": "2026-10-31",
+    "inspection_date": "2026-11-04",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Foley",
+    "county": "Baldwin County",
+    "state": "AL",
+    "form": {
+      "damage_type": "Flood / Water Intrusion",
+      "occupancy_status": "Unoccupied",
+      "description": "Storm surge pushed water into the house and it reached the electrical outlets along the first floor. Nobody has been living there since the flood.",
+      "estimated_loss": 12400
+    },
+    "photo": {
+      "reference": "FPN-0120",
+      "notes": "Photos show drywall wicking up about two feet on the ground floor walls and baseboards pulled away. Framing is sound and the structure is livable once dried out."
+    },
+    "flags": [
+      {
+        "type": "repeated_policy_number",
+        "other_claims": [
+          "LM-GC-0166"
+        ]
+      },
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0019",
+          "LM-GC-0049"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Routine Repair"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0155",
+    "policy_number": "[masked]",
+    "date_filed": "2026-10-28",
+    "inspection_date": "2026-10-30",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Thibodaux",
+    "county": "Lafourche Parish",
+    "state": "LA",
+    "form": {
+      "damage_type": "Tree Impact",
+      "occupancy_status": "Staying in home",
+      "description": "A large limb came down and hit the side of the house during the storm. The gutter is bent and there is some damage to the siding, but we are staying put.",
+      "estimated_loss": 9300
+    },
+    "photo": {
+      "reference": "FPN-0070",
+      "notes": "Photos show dented gutter on the east side and a small siding crack below the eave. Limb has been removed from the yard, and roof and windows are intact."
+    },
+    "flags": [
+      {
+        "type": "repeated_policy_number",
+        "other_claims": [
+          "LM-GC-0168"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Routine Repair"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0156",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-05",
+    "inspection_date": "2026-11-09",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Port Arthur",
+    "county": "Jefferson County",
+    "state": "TX",
+    "form": {
+      "damage_type": "Roof Damage",
+      "occupancy_status": "Relocated - with family",
+      "description": "Most of the shingles blew off the roof and we have tarps on it now. The family took us in until the roof is fixed and the ceiling is safe again.",
+      "estimated_loss": 52800
+    },
+    "photo": {
+      "reference": "FPN-0136",
+      "notes": "Photos show partial decking exposed over two bedrooms and shingles gone across the south slope. Interior rooms still livable with tarp in place and power on."
+    },
+    "flags": [
+      {
+        "type": "repeated_policy_number",
+        "other_claims": [
+          "LM-GC-0169"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Major Structural"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0157",
+    "policy_number": "[masked]",
+    "date_filed": "2026-10-30",
+    "inspection_date": "2026-11-03",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Gulfport",
+    "county": "Harrison County",
+    "state": "MS",
+    "form": {
+      "damage_type": "Wind Damage",
+      "occupancy_status": "Staying in home",
+      "description": "A few shingles are missing from the roof and the wind blew some of the top ridge off. We think there might be a small leak in the attic but nothing big.",
+      "estimated_loss": 6400
+    },
+    "photo": {
+      "reference": "FPN-0112",
+      "notes": "Photos show ridge cap gone along most of the roofline and a small water stain on attic decking near the vent. Ceilings below are dry and the home is livable."
+    },
+    "flags": [
+      {
+        "type": "repeated_policy_number",
+        "other_claims": [
+          "LM-GC-0171"
+        ]
+      },
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0008",
+          "LM-GC-0031",
+          "LM-GC-0119"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Routine Repair"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0158",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-08",
+    "inspection_date": "2026-11-12",
+    "property_type": "Duplex",
+    "street_address": "[masked]",
+    "city": "Houma",
+    "county": "Terrebonne Parish",
+    "state": "LA",
+    "form": {
+      "damage_type": "Structural Damage",
+      "occupancy_status": "Unknown",
+      "description": "The floor in the front room is sagging and a wall has a crack running up to the ceiling. We do not know if it is safe to go in the back of the house.",
+      "estimated_loss": 128500
+    },
+    "photo": {
+      "reference": "FPN-0084",
+      "notes": "Photos show foundation shift at the northeast corner, with a wall tilted off plumb and visible separation at the slab. Structure is unsafe to enter until shored."
+    },
+    "flags": [
+      {
+        "type": "repeated_policy_number",
+        "other_claims": [
+          "LM-GC-0172"
+        ]
+      },
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0069"
+        ]
+      },
+      {
+        "type": "occupancy_unknown"
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Major Structural"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0159",
+    "policy_number": "[masked]",
+    "date_filed": "2026-10-29",
+    "inspection_date": "2026-11-02",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Metairie",
+    "county": "Jefferson Parish",
+    "state": "LA",
+    "form": {
+      "damage_type": "Fence / Siding Damage",
+      "occupancy_status": "Staying in home",
+      "description": "Vinyl siding is torn loose on the south wall from the wind. Nothing else seems wrong and we are still staying in the house.",
+      "estimated_loss": 2400
+    },
+    "photo": {
+      "reference": "FPN-0198",
+      "notes": "Photos show vinyl siding loose on the south wall only with no panels missing and no water getting into the wall. Structure intact and roof secure."
+    },
+    "flags": [
+      {
+        "type": "repeated_policy_number",
+        "other_claims": [
+          "LM-GC-0173"
+        ]
+      },
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0073",
+          "LM-GC-0138"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Minor Cosmetic"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0160",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-11",
+    "inspection_date": "2026-11-15",
+    "property_type": "Townhouse",
+    "street_address": "[masked]",
+    "city": "Galveston",
+    "county": "Galveston County",
+    "state": "TX",
+    "form": {
+      "damage_type": "Roof Damage",
+      "occupancy_status": "Relocated - hotel",
+      "description": "The roof is leaking into two rooms and the ceiling has brown stains. We moved to a hotel because the bedroom ceiling looks like it could fall.",
+      "estimated_loss": 21700
+    },
+    "photo": {
+      "reference": "FPN-0151",
+      "notes": "Photos show a blue tarp over the damaged section of roof and a water stain on the bedroom ceiling below. Interior dry at time of inspection."
+    },
+    "flags": [
+      {
+        "type": "repeated_policy_number",
+        "other_claims": [
+          "LM-GC-0174"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Routine Repair"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0161",
+    "policy_number": "[masked]",
+    "date_filed": "2026-10-28",
+    "inspection_date": "2026-11-04",
+    "property_type": "Mobile Home",
+    "street_address": "[masked]",
+    "city": "Mobile",
+    "county": "Mobile County",
+    "state": "AL",
+    "form": {
+      "damage_type": "Wind Damage",
+      "occupancy_status": "Relocated - with family",
+      "description": "A roof panel peeled off in the storm and the wind got under the skirting. Family has taken us in for now until repairs are started.",
+      "estimated_loss": 46200
+    },
+    "photo": {
+      "reference": "FPN-0185",
+      "notes": "Photos show torn skirting along the north side and one wall panel missing from the left end. Roof edge damaged but home still standing and anchored."
+    },
+    "flags": [
+      {
+        "type": "repeated_policy_number",
+        "other_claims": [
+          "LM-GC-0175"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Major Structural"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0162",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-13",
+    "inspection_date": "2026-11-16",
+    "property_type": "Condo Unit",
+    "street_address": "[masked]",
+    "city": "New Orleans",
+    "county": "Orleans Parish",
+    "state": "LA",
+    "form": {
+      "damage_type": "Other",
+      "occupancy_status": "Staying in home",
+      "description": "Screens are torn and the back railing came loose from the balcony. Nothing else is damaged that I can see and we are staying put.",
+      "estimated_loss": 2300
+    },
+    "photo": {
+      "reference": "FPN-0173",
+      "notes": "Photos show two torn window screens and a loose balcony railing on the rear side. No water intrusion and the unit is safe to occupy."
+    },
+    "flags": [
+      {
+        "type": "repeated_policy_number",
+        "other_claims": [
+          "LM-GC-0176"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Minor Cosmetic"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0163",
+    "policy_number": "[masked]",
+    "date_filed": "2026-10-31",
+    "inspection_date": "2026-11-05",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Ocean Springs",
+    "county": "Jackson County",
+    "state": "MS",
+    "form": {
+      "damage_type": "Tree Impact",
+      "occupancy_status": "Relocated - with family",
+      "description": "A large oak tree fell on the garage and the roof is crushed where it landed. We have moved in with family while the garage is checked.",
+      "estimated_loss": 142500
+    },
+    "photo": {
+      "reference": "FPN-0056",
+      "notes": "Photos show a crushed backyard shed and damage to the garage roof where the tree came down. Main house roof and walls appear intact."
+    },
+    "flags": [
+      {
+        "type": "repeated_policy_number",
+        "other_claims": [
+          "LM-GC-0178"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Routine Repair"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0164",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-15",
+    "inspection_date": "2026-11-16",
+    "property_type": "Duplex",
+    "street_address": "[masked]",
+    "city": "Lake Charles",
+    "county": "Calcasieu Parish",
+    "state": "LA",
+    "form": {
+      "damage_type": "Flood / Water Intrusion",
+      "occupancy_status": "Relocated - shelter",
+      "description": "Flood water came up to the ceiling in both floors and has not drained. We got out with only what we could carry and are in a shelter now.",
+      "estimated_loss": 112000
+    },
+    "photo": {
+      "reference": "FPN-0004",
+      "notes": "Photos show a six-foot mud line on the walls of both units and interior drywall gone. No power to the building and the structure is not safe to enter."
+    },
+    "flags": [
+      {
+        "type": "repeated_policy_number",
+        "other_claims": [
+          "LM-GC-0179"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Urgent Unlivable"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0165",
+    "policy_number": "[masked]",
+    "date_filed": "2026-10-28",
+    "inspection_date": "2026-10-31",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Houma",
+    "county": "Terrebonne Parish",
+    "state": "LA",
+    "form": {
+      "damage_type": "Roof Damage",
+      "occupancy_status": "Relocated - with family",
+      "description": "Lost a bunch of shingles off the back slope during the storm and there is a big torn spot over the rear bedroom. Interior looks dry so far, but we are staying with my sister until the roof is fixed.",
+      "estimated_loss": 52400
+    },
+    "photo": {
+      "reference": "FPN-0141",
+      "notes": "Photos show partial roof loss on the rear slope with decking exposed in two areas. Interior ceilings are dry with no active water. Structure stable and the home is livable with repairs."
+    },
+    "flags": [
+      {
+        "type": "repeated_policy_number",
+        "other_claims": [
+          "LM-GC-0153"
+        ]
+      },
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0098"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Major Structural"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0166",
+    "policy_number": "[masked]",
+    "date_filed": "2026-10-28",
+    "inspection_date": "2026-11-02",
+    "property_type": "Mobile Home",
+    "street_address": "[masked]",
+    "city": "Lake Charles",
+    "county": "Calcasieu Parish",
+    "state": "LA",
+    "form": {
+      "damage_type": "Wind Damage",
+      "occupancy_status": "Relocated - hotel",
+      "description": "The wind shoved the mobile home off its blocks and it sits crooked now. Front door will not close and the walls are pulling apart. We are paying for a hotel room out of pocket until someone looks at it.",
+      "estimated_loss": 118600
+    },
+    "photo": {
+      "reference": "FPN-0158",
+      "notes": "Photos show the mobile home displaced off its piers, frame cracked at the rear corner, and floor sagging near the kitchen. Not safe for occupancy. Power disconnected at the meter."
+    },
+    "flags": [
+      {
+        "type": "repeated_policy_number",
+        "other_claims": [
+          "LM-GC-0154"
+        ]
+      },
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0020",
+          "LM-GC-0078",
+          "LM-GC-0101",
+          "LM-GC-0148"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Urgent Unlivable"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0167",
+    "policy_number": "[masked]",
+    "date_filed": "2026-10-29",
+    "inspection_date": "2026-11-03",
+    "property_type": "Condo Unit",
+    "street_address": "[masked]",
+    "city": "Galveston",
+    "county": "Galveston County",
+    "state": "TX",
+    "form": {
+      "damage_type": "Flood / Water Intrusion",
+      "occupancy_status": "Staying in home",
+      "description": "Water came in through the ground floor of the condo during the surge and it has mostly drained. Drywall is wet up about two feet and the carpet needs pulling. We are still living in the unit.",
+      "estimated_loss": 14200
+    },
+    "photo": {
+      "reference": "FPN-0196",
+      "notes": "Photos show drywall wet to about two feet on ground-floor walls, baseboards lifted, and carpet soaked in the front room. Power is on and no structural damage is visible. Mold barrier needed."
+    },
+    "flags": [
+      {
+        "type": "repeated_address",
+        "other_claims": [
+          "LM-GC-0082"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Routine Repair"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0168",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-01",
+    "inspection_date": "2026-11-06",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Pascagoula",
+    "county": "Jackson County",
+    "state": "MS",
+    "form": {
+      "damage_type": "Minor Damage",
+      "occupancy_status": "Staying in home",
+      "description": "Just some minor damage from the wind, a few things off the roof and a bit of water on the carpet. We are still staying in the house and it seems fine to us.",
+      "estimated_loss": 3100
+    },
+    "photo": {
+      "reference": "FPN-0172",
+      "notes": "Photos show roof decking open over two bedrooms with sky visible from inside and wet insulation hanging down. Rooms marked unsafe to enter. Not safe to occupy until the roof is tarped."
+    },
+    "flags": [
+      {
+        "type": "repeated_policy_number",
+        "other_claims": [
+          "LM-GC-0155"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Urgent Unlivable"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0169",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-03",
+    "inspection_date": "2026-11-07",
+    "property_type": "Duplex",
+    "street_address": "[masked]",
+    "city": "Bay St. Louis",
+    "county": "Hancock County",
+    "state": "MS",
+    "form": {
+      "damage_type": "Interior Water Damage",
+      "occupancy_status": "Relocated - shelter",
+      "description": "There is a water stain on the ceiling in the upstairs hall of our duplex unit from the rain that came in. It looks like it came through the roof but only in one spot. We moved to the shelter for a few nights.",
+      "estimated_loss": 9800
+    },
+    "photo": {
+      "reference": "FPN-0163",
+      "notes": "Photos show a ceiling water stain about four feet across in one hallway, with no active dripping at inspection. Roof tarped at one corner. Home is livable and repair is limited to ceiling and paint."
+    },
+    "flags": [
+      {
+        "type": "repeated_policy_number",
+        "other_claims": [
+          "LM-GC-0156"
+        ]
+      },
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0086",
+          "LM-GC-0136"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Routine Repair"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0170",
+    "policy_number": "[masked]",
+    "date_filed": "2026-10-30",
+    "inspection_date": "2026-11-04",
+    "property_type": "Townhouse",
+    "street_address": "[masked]",
+    "city": "Gulf Shores",
+    "county": "Baldwin County",
+    "state": "AL",
+    "form": {
+      "damage_type": "Fence / Siding Damage",
+      "occupancy_status": "Staying in home",
+      "description": "The storm absolutely destroyed our fence and tore off half the siding on the back of the townhouse. It is a total disaster out there and the whole back wall looks like it could come down.",
+      "estimated_loss": 2600
+    },
+    "photo": {
+      "reference": "FPN-0177",
+      "notes": "Photos show about 20 ft of privacy fence down and vinyl siding torn loose on the rear wall. Roof intact and interior dry. House is intact and safe to occupy."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0026",
+          "LM-GC-0047",
+          "LM-GC-0150"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Minor Cosmetic"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0171",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-05",
+    "inspection_date": "2026-11-10",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Metairie",
+    "county": "Jefferson Parish",
+    "state": "LA",
+    "form": {
+      "damage_type": "Structural Damage",
+      "occupancy_status": "Unoccupied",
+      "description": "The north exterior wall fell in during the wind and the roof is open above it. Nobody has been living in the house since the storm. We have not been able to get inside because it looks dangerous.",
+      "estimated_loss": 128900
+    },
+    "photo": {
+      "reference": "FPN-0152",
+      "notes": "Photos show the north exterior wall collapsed to the foundation with rafters exposed and roof open over two rooms. Structure unsafe to enter. Site fenced off pending engineer review."
+    },
+    "flags": [
+      {
+        "type": "repeated_policy_number",
+        "other_claims": [
+          "LM-GC-0157"
+        ]
+      },
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0080",
+          "LM-GC-0127"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Urgent Unlivable"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0172",
+    "policy_number": "[masked]",
+    "date_filed": "2026-10-29",
+    "inspection_date": "2026-11-02",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Port Arthur",
+    "county": "Jefferson County",
+    "state": "TX",
+    "form": {
+      "damage_type": "Roof Damage",
+      "occupancy_status": "Staying in home",
+      "description": "The roof is leaking into both bedrooms every time it rains and we have buckets all over the floor. We are still sleeping in the house but it is getting worse each night.",
+      "estimated_loss": 47300
+    },
+    "photo": {
+      "reference": "FPN-0181",
+      "notes": "Photos show partial roof loss with a blue tarp over the southeast section, water staining on two bedroom ceilings, and rafters intact. Rooms are livable with the tarp in place. Power is on."
+    },
+    "flags": [
+      {
+        "type": "repeated_policy_number",
+        "other_claims": [
+          "LM-GC-0158"
+        ]
+      },
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0017"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Major Structural"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0173",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-07",
+    "inspection_date": "2026-11-11",
+    "property_type": "Mobile Home",
+    "street_address": "[masked]",
+    "city": "Ocean Springs",
+    "county": "Jackson County",
+    "state": "MS",
+    "form": {
+      "damage_type": "Tree Impact",
+      "occupancy_status": "Relocated - with family",
+      "description": "A limb from the big oak in the yard came down during the storm and went through the bedroom wall. We have moved in with my sister until it is fixed.",
+      "estimated_loss": 22700
+    },
+    "photo": {
+      "reference": "FPN-0144",
+      "notes": "Photos show a contained opening in the bedroom wall where the limb entered, with the roof intact over that room and no water staining visible."
+    },
+    "flags": [
+      {
+        "type": "repeated_policy_number",
+        "other_claims": [
+          "LM-GC-0159"
+        ]
+      },
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0013",
+          "LM-GC-0054",
+          "LM-GC-0085",
+          "LM-GC-0110",
+          "LM-GC-0114"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Routine Repair"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0174",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-09",
+    "inspection_date": "2026-11-12",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Cameron",
+    "county": "Cameron Parish",
+    "state": "LA",
+    "form": {
+      "damage_type": "Other",
+      "occupancy_status": "Unknown",
+      "description": "The shop out back was completely destroyed by the wind and the roof of the house lost a lot of shingles too. We do not know if we can stay here right now.",
+      "estimated_loss": 74500
+    },
+    "photo": {
+      "reference": "FPN-0123",
+      "notes": "Photos show the outbuilding collapsed into a pile of debris and a section of the house roof missing over the rear rooms, with the front still standing."
+    },
+    "flags": [
+      {
+        "type": "repeated_policy_number",
+        "other_claims": [
+          "LM-GC-0160"
+        ]
+      },
+      {
+        "type": "occupancy_unknown"
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Major Structural"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0175",
+    "policy_number": "[masked]",
+    "date_filed": "2026-10-28",
+    "inspection_date": "2026-11-01",
+    "property_type": "Townhouse",
+    "street_address": "[masked]",
+    "city": "Panama City",
+    "county": "Bay County",
+    "state": "FL",
+    "form": {
+      "damage_type": "Wind Damage",
+      "occupancy_status": "Relocated - hotel",
+      "description": "Wind blew out two of the windows on the front side and rain came in and soaked the living room carpet. Roof looks fine from the street as far as we can tell.",
+      "estimated_loss": 41000
+    },
+    "photo": {
+      "reference": "FPN-0130",
+      "notes": "Photos show wet drywall around the blown-out window openings in the living room and wet carpet, with the roof surface intact and no visible holes."
+    },
+    "flags": [
+      {
+        "type": "repeated_policy_number",
+        "other_claims": [
+          "LM-GC-0161"
+        ]
+      },
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0076",
+          "LM-GC-0091"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Routine Repair"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0176",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-12",
+    "inspection_date": "2026-11-14",
+    "property_type": "Condo Unit",
+    "street_address": "[masked]",
+    "city": "Pensacola",
+    "county": "Escambia County",
+    "state": "FL",
+    "form": {
+      "damage_type": "Other",
+      "occupancy_status": "Staying in home",
+      "description": "Screens on the lanai got torn up and one of the gutters pulled loose from the fascia. Otherwise the condo is fine and we are still living here.",
+      "estimated_loss": 2100
+    },
+    "photo": {
+      "reference": "FPN-0159",
+      "notes": "Photos show torn lanai screens and one gutter hanging loose at the corner, with no damage to the roofline or interior visible from the balcony."
+    },
+    "flags": [
+      {
+        "type": "repeated_policy_number",
+        "other_claims": [
+          "LM-GC-0162"
+        ]
+      },
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0042"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Minor Cosmetic"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0177",
+    "policy_number": "[masked]",
+    "date_filed": "2026-10-31",
+    "inspection_date": "2026-11-05",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "New Orleans",
+    "county": "Orleans Parish",
+    "state": "LA",
+    "form": {
+      "damage_type": "Flood / Water Intrusion",
+      "occupancy_status": "Relocated - with family",
+      "description": "Water came up over the ground floor and has been sitting there for days, it reached the ceiling line in the front rooms. Our family is staying with relatives until someone says it is safe.",
+      "estimated_loss": 97200
+    },
+    "photo": {
+      "reference": "FPN-0147",
+      "notes": "Photos show standing water across the ground floor to the ceiling line, damp walls and rooms that appear unsafe to enter until the structure is assessed."
+    },
+    "flags": [],
+    "reference_only": {
+      "handler_queue": "Urgent Unlivable"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0178",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-04",
+    "inspection_date": "2026-11-08",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "Fairhope",
+    "county": "Baldwin County",
+    "state": "AL",
+    "form": {
+      "damage_type": "Roof Damage",
+      "occupancy_status": "Staying in home",
+      "description": "A few shingles are missing across the front of the roof after the storm. We have been sleeping in the house and it still feels okay but we want it looked at.",
+      "estimated_loss": 46800
+    },
+    "photo": {
+      "reference": "FPN-0189",
+      "notes": "Photos show exposed roof decking above one bedroom at the front of the house where shingles are gone, with the rest of the roof largely intact."
+    },
+    "flags": [
+      {
+        "type": "repeated_policy_number",
+        "other_claims": [
+          "LM-GC-0163"
+        ]
+      },
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0010"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Major Structural"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0179",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-10",
+    "inspection_date": "2026-11-13",
+    "property_type": "Mobile Home",
+    "street_address": "[masked]",
+    "city": "Mobile",
+    "county": "Mobile County",
+    "state": "AL",
+    "form": {
+      "damage_type": "Wind Damage",
+      "occupancy_status": "Relocated - shelter",
+      "description": "The mobile home got flipped by the wind and the front end is crushed in. We were moved to the shelter the night of the storm and have not been back inside.",
+      "estimated_loss": 176500
+    },
+    "photo": {
+      "reference": "FPN-0124",
+      "notes": "Photos show the mobile home overturned onto its side with the front section crushed, no habitable roof remaining and the unit not safe to enter."
+    },
+    "flags": [
+      {
+        "type": "repeated_policy_number",
+        "other_claims": [
+          "LM-GC-0164"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Urgent Unlivable"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0180",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-15",
+    "inspection_date": "2026-11-16",
+    "property_type": "Single Family Home",
+    "street_address": "[masked]",
+    "city": "League City",
+    "county": "Galveston County",
+    "state": "TX",
+    "form": {
+      "damage_type": "Tree Impact",
+      "occupancy_status": "Staying in home",
+      "description": "A big limb came off the oak and knocked down several panels of the back fence. The house looks fine from what I can see, just need the fence fixed.",
+      "estimated_loss": 3200
+    },
+    "photo": {
+      "reference": "FPN-0111",
+      "notes": "Photos show several back fence panels down and leaning, with the house itself undamaged and no roof or wall damage visible from the yard."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0072"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Minor Cosmetic"
+    }
+  },
+  {
+    "claim_id": "LM-GC-0181",
+    "policy_number": "[masked]",
+    "date_filed": "2026-11-06",
+    "inspection_date": "2026-11-09",
+    "property_type": "Duplex",
+    "street_address": "[masked]",
+    "city": "Biloxi",
+    "county": "Harrison County",
+    "state": "MS",
+    "form": {
+      "damage_type": "Structural Damage",
+      "occupancy_status": "Unoccupied",
+      "description": "Back porch pulled loose from the house and the whole rear of the place is shifting. Nobody has been living here since the storm, so we have not gone back in.",
+      "estimated_loss": 84500
+    },
+    "photo": {
+      "reference": "FPN-0102",
+      "notes": "Photos show porch framing pulled away from the main wall and cracked interior drywall in the back bedroom and hallway. Roof intact, no standing water. Front section looks stable."
+    },
+    "flags": [
+      {
+        "type": "shared_photo_reference",
+        "other_claims": [
+          "LM-GC-0027",
+          "LM-GC-0040"
+        ]
+      }
+    ],
+    "reference_only": {
+      "handler_queue": "Major Structural"
+    }
+  }
+]

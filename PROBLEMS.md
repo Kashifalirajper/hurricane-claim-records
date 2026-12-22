@@ -12,7 +12,7 @@ Source: Liberty Mutual Gulf Coast Hurricane Claims Sample, 181 claims, 15 column
 | 6 | The same address is on two claims | 0031 and 0056 (likely duplicate), 0082 and 0167 (separate losses) | Flag for a person, never merge or delete |
 | 7 | Occupancy is "Unknown" | 0011, 0022, 0030, 0036, 0047, 0158, 0174 | Keep "Unknown" and flag it, don't guess |
 | 8 | The occupancy field doesn't match the description | 0009, 0051, 0107 | Keep both and flag it |
-| 9 | Lake Charles is also written "Lk Charles" | 0014, 0051, 0092, 0129, 0151 | Change it to "Lake Charles" and keep the original address |
+| 9 | Lake Charles is also written "Lk Charles" | 0014, 0051, 0092, 0129, 0151 | Change it to "Lake Charles" and flag it |
 | 10 | Estimated loss doesn't show urgency | 0168 is unlivable at $3,100; 0140 is routine at $168,000 | Keep the number, don't use it to sort |
 
 ## Open questions
