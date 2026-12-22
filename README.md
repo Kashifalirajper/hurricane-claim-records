@@ -25,5 +25,7 @@ Put the claims sample at `data/claims_sample.xlsx` first. It isn't in this repo 
 - `claims.py`: reads the sample with [Docling](https://github.com/docling-project/docling), stops on missing columns, empty cells or repeated claim IDs, standardizes the city spelling, and lists values shared by more than one claim
 - `build_records.py`: pairs each form with its photo notes by `claim_id`, adds flags, masks private fields and saves the records
 - `RECORDS_PROMPT.md`: the prompt given to Claude Code to build the records
+- [ROUTING_PROMPT.md](ROUTING_PROMPT.md): the prompt the claims router sends to the model with every claim
+- `ROUTING_NOTES.md`: why the prompt says what it does, and how it did on five claims
 - `PROBLEMS.md`: what's wrong in the sample and how the records handle it
-- `tests/`: tests for the loader and the saved records
+- `tests/`: tests for the loader, the saved records and the routing prompt
