@@ -1,0 +1,6 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+# Claims sample: has policy numbers and home addresses, so it stays out of the public repo
+data/*.xlsx
