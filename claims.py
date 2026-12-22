@@ -1,11 +1,11 @@
-"""Load the hurricane claims sample and find values shared by more than one claim.
+"""Load the hurricane claims sample with Docling and find values shared by more than one claim.
 
 Run: python claims.py
 """
 from collections import defaultdict
 from pathlib import Path
 
-from openpyxl import load_workbook
+from docling.document_converter import DocumentConverter
 
 SAMPLE = Path(__file__).parent / "data" / "claims_sample.xlsx"
 COLUMNS = [
@@ -17,14 +17,18 @@ COLUMNS = [
 
 def load_claims(path=SAMPLE):
     """Return one dict per claim. Stops if a column, a value or a unique claim_id is missing."""
-    header, *rows = load_workbook(path, read_only=True).active.iter_rows(values_only=True)
-    if list(header) != COLUMNS:
+    tables = DocumentConverter().convert(path).document.tables
+    if len(tables) != 1:  # Docling splits a sheet with blank rows or columns into several tables
+        raise ValueError(f"Expected 1 table, found {len(tables)}")
+    header, *rows = [[cell.text.strip() for cell in row] for row in tables[0].data.grid]
+    if header != COLUMNS:
         raise ValueError(f"Unexpected columns: {header}")
     claims = [dict(zip(COLUMNS, row)) for row in rows]
     for claim in claims:
-        empty = [c for c in COLUMNS if claim[c] is None or not str(claim[c]).strip()]
+        empty = [c for c in COLUMNS if not claim[c]]
         if empty:
             raise ValueError(f"{claim['claim_id']}: empty {empty}")
+        claim["estimated_loss"] = int(claim["estimated_loss"])
     if len({c["claim_id"] for c in claims}) != len(claims):
         raise ValueError("claim_id is not unique")
     return claims
